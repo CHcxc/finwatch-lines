@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T00:05:11Z",
- "generated_ts": 1795910711,
+ "generated_at": "2026-11-29T00:20:36Z",
+ "generated_ts": 1795911636,
  "note": "finwatch 机器人现在的线 (4H): 每个区一条代表线。只有价格和时间。",
  "symbols": {
   "BTCUSDT": {
@@ -14,7 +14,7 @@
      "side": "support",
      "kind": "horizontal",
      "seed": false,
-     "touches": 7,
+     "touches": 8,
      "p1": {
       "t": 1782316800,
       "price": 59056.73
@@ -46,7 +46,7 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      57710.703,
+      57459.73275,
       58178.1
      ],
      "zone_lines": 3
@@ -67,10 +67,10 @@
      },
      "slope_per_day": -647.092,
      "zone": [
-      56092.118,
+      56605.212,
       57247.6915
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 1591,
@@ -131,9 +131,9 @@
      "slope_per_day": 0.0,
      "zone": [
       61846.2815,
-      61860.08
+      62099.639
      ],
-     "zone_lines": 2
+     "zone_lines": 3
     }
    ]
   },
@@ -143,25 +143,25 @@
    "bar_ts": 1795896000,
    "lines": [
     {
-     "id": 2566,
+     "id": 967,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 16,
+     "touches": 13,
      "p1": {
-      "t": 1790640000,
-      "price": 2708.17908333
+      "t": 1792684800,
+      "price": 2381.499
      },
      "p2": {
       "t": 1795896000,
-      "price": 1638.15116667
+      "price": 1632.16325
      },
-     "slope_per_day": -17.5895,
+     "slope_per_day": -20.1615,
      "zone": [
       1632.16325,
-      1645.19
+      1646.895
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 2017,
@@ -185,23 +185,23 @@
      "zone_lines": 5
     },
     {
-     "id": 2418,
+     "id": 2650,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 6,
+     "touches": 7,
      "p1": {
-      "t": 1793707200,
-      "price": 2341.40583333
+      "t": 1793188800,
+      "price": 2331.7125
      },
      "p2": {
       "t": 1795896000,
-      "price": 1562.27916667
+      "price": 1563.0275
      },
-     "slope_per_day": -30.755,
+     "slope_per_day": -24.5325,
      "zone": [
-      1562.27916667,
-      1562.27916667
+      1563.0275,
+      1563.0275
      ],
      "zone_lines": 1
     },
@@ -222,16 +222,16 @@
      "slope_per_day": -25.725,
      "zone": [
       1650.77,
-      1673.15
+      1675.78783333
      ],
-     "zone_lines": 4
+     "zone_lines": 5
     },
     {
      "id": 1606,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 12,
+     "touches": 14,
      "p1": {
       "t": 1790928000,
       "price": 2761.28041667
@@ -242,8 +242,29 @@
      },
      "slope_per_day": -18.2125,
      "zone": [
-      1704.42,
-      1720.99
+      1676.97333333,
+      1722.08833333
+     ],
+     "zone_lines": 4
+    },
+    {
+     "id": 2248,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 8,
+     "p1": {
+      "t": 1794729600,
+      "price": 1833.76
+     },
+     "p2": {
+      "t": 1795896000,
+      "price": 1731.84175
+     },
+     "slope_per_day": -7.5495,
+     "zone": [
+      1720.99,
+      1731.84175
      ],
      "zone_lines": 3
     }
@@ -255,46 +276,67 @@
    "bar_ts": 1795896000,
    "lines": [
     {
-     "id": 2535,
-     "side": "support",
-     "kind": "horizontal",
-     "seed": false,
-     "touches": 7,
-     "p1": {
-      "t": 1782619200,
-      "price": 69.95
-     },
-     "p2": {
-      "t": 1795896000,
-      "price": 69.95
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      68.795,
-      69.95
-     ],
-     "zone_lines": 5
-    },
-    {
-     "id": 2491,
+     "id": 453,
      "side": "support",
      "kind": "sloped",
      "seed": false,
      "touches": 9,
      "p1": {
-      "t": 1790640000,
-      "price": 116.774
+      "t": 1792684800,
+      "price": 102.70466667
      },
      "p2": {
       "t": 1795896000,
-      "price": 68.65483333
+      "price": 70.40683333
      },
-     "slope_per_day": -0.791,
+     "slope_per_day": -0.869,
+     "zone": [
+      69.188,
+      70.40683333
+     ],
+     "zone_lines": 6
+    },
+    {
+     "id": 1353,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 14,
+     "p1": {
+      "t": 1791216000,
+      "price": 119.424
+     },
+     "p2": {
+      "t": 1795896000,
+      "price": 68.074
+     },
+     "slope_per_day": -0.948,
+     "zone": [
+      68.074,
+      69.035
+     ],
+     "zone_lines": 8
+    },
+    {
+     "id": 1380,
+     "side": "support",
+     "kind": "horizontal",
+     "seed": false,
+     "touches": 4,
+     "p1": {
+      "t": 1781438400,
+      "price": 67.53
+     },
+     "p2": {
+      "t": 1795896000,
+      "price": 67.53
+     },
+     "slope_per_day": 0.0,
      "zone": [
       67.53,
-      68.70666667
+      67.53
      ],
-     "zone_lines": 5
+     "zone_lines": 1
     },
     {
      "id": 2592,
@@ -313,9 +355,9 @@
      "slope_per_day": -0.771,
      "zone": [
       71.075,
-      72.37816667
+      71.35633333
      ],
-     "zone_lines": 3
+     "zone_lines": 2
     },
     {
      "id": 1372,
@@ -406,7 +448,7 @@
       141.78866667,
       143.978
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 1813,
@@ -427,28 +469,28 @@
       149.96,
       153.3155
      ],
-     "zone_lines": 5
+     "zone_lines": 4
     },
     {
-     "id": 1644,
+     "id": 1205,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 7,
+     "touches": 4,
      "p1": {
-      "t": 1793188800,
-      "price": 223.202
+      "t": 1792584000,
+      "price": 215.15
      },
      "p2": {
       "t": 1795896000,
-      "price": 157.12
+      "price": 153.81666667
      },
-     "slope_per_day": -2.109,
+     "slope_per_day": -1.6,
      "zone": [
       153.81666667,
-      157.12
+      155.44
      ],
-     "zone_lines": 3
+     "zone_lines": 2
     }
    ]
   },
@@ -458,22 +500,22 @@
    "bar_ts": 1795896000,
    "lines": [
     {
-     "id": 1727,
+     "id": 1728,
      "side": "support",
      "kind": "sloped",
      "seed": false,
      "touches": 5,
      "p1": {
-      "t": 1794499200,
-      "price": 590.67
+      "t": 1794585600,
+      "price": 520.86
      },
      "p2": {
       "t": 1795896000,
-      "price": 413.87941667
+      "price": 421.67
      },
-     "slope_per_day": -10.9355,
+     "slope_per_day": -6.54,
      "zone": [
-      413.87941667,
+      418.83266667,
       421.67
      ],
      "zone_lines": 2
@@ -515,10 +557,10 @@
      },
      "slope_per_day": -2.188,
      "zone": [
-      424.33866667,
+      421.16033333,
       429.97166667
      ],
-     "zone_lines": 2
+     "zone_lines": 3
     },
     {
      "id": 2123,
@@ -553,7 +595,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 9,
      "p1": {
       "t": 1790035200,
       "price": 1413.467
@@ -585,10 +627,10 @@
      },
      "slope_per_day": -2.077,
      "zone": [
-      807.74983333,
+      799.842,
       814.88
      ],
-     "zone_lines": 3
+     "zone_lines": 6
     },
     {
      "id": 2088,
@@ -619,25 +661,25 @@
    "bar_ts": 1795896000,
    "lines": [
     {
-     "id": 2572,
+     "id": 2021,
      "side": "support",
-     "kind": "horizontal",
+     "kind": "sloped",
      "seed": false,
      "touches": 5,
      "p1": {
       "t": 1793750400,
-      "price": 56.3415
+      "price": 57.22
      },
      "p2": {
       "t": 1795896000,
-      "price": 56.3415
+      "price": 56.00316667
      },
-     "slope_per_day": 0.0,
+     "slope_per_day": -0.049,
      "zone": [
       55.985,
-      56.3415
+      56.603
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 1912,
@@ -655,10 +697,10 @@
      },
      "slope_per_day": 0.192,
      "zone": [
-      55.381,
+      54.53883333,
       55.381
      ],
-     "zone_lines": 1
+     "zone_lines": 4
     },
     {
      "id": 2073,
@@ -686,7 +728,7 @@
      "side": "resistance",
      "kind": "horizontal",
      "seed": false,
-     "touches": 5,
+     "touches": 6,
      "p1": {
       "t": 1793980800,
       "price": 57.48
@@ -697,31 +739,52 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      57.01,
-      57.84083333
+      56.65866667,
+      57.48
      ],
      "zone_lines": 3
     },
     {
-     "id": 2570,
+     "id": 2657,
      "side": "resistance",
-     "kind": "horizontal",
+     "kind": "sloped",
      "seed": false,
-     "touches": 6,
+     "touches": 4,
      "p1": {
-      "t": 1794254400,
-      "price": 58.9495
+      "t": 1793750400,
+      "price": 56.6
      },
      "p2": {
       "t": 1795896000,
-      "price": 58.9495
+      "price": 58.36316667
      },
-     "slope_per_day": 0.0,
+     "slope_per_day": 0.071,
      "zone": [
-      58.9495,
-      59.28666667
+      57.84083333,
+      58.36316667
      ],
      "zone_lines": 2
+    },
+    {
+     "id": 1609,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 4,
+     "p1": {
+      "t": 1793448000,
+      "price": 65.265
+     },
+     "p2": {
+      "t": 1795896000,
+      "price": 59.28666667
+     },
+     "slope_per_day": -0.211,
+     "zone": [
+      59.28666667,
+      59.28666667
+     ],
+     "zone_lines": 1
     }
    ]
   },
@@ -795,10 +858,10 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      130.09066667,
+      129.2,
       130.82233333
      ],
-     "zone_lines": 4
+     "zone_lines": 6
     },
     {
      "id": 2164,
