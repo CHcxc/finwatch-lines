@@ -1,7 +1,7 @@
 {
  "version": 2,
- "generated_at": "2026-12-01T10:26:31Z",
- "generated_ts": 1796120791,
+ "generated_at": "2026-12-01T10:28:34Z",
+ "generated_ts": 1796120914,
  "note": "finwatch 机器人现在的线 (4H): 每个区一条代表线; fit_points = 画这条线用的点。只有价格和时间。",
  "symbols": {
   "BTCUSDT": {
