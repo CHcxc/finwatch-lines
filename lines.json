@@ -1,11 +1,11 @@
 {
  "version": 2,
- "generated_at": "2027-01-01T00:05:10Z",
- "generated_ts": 1798761910,
+ "generated_at": "2027-01-01T00:21:42Z",
+ "generated_ts": 1798762902,
  "note": "finwatch 机器人现在的线 (4H): 每个区一条代表线; fit_points = 画这条线用的点。只有价格和时间。",
  "symbols": {
   "BTCUSDT": {
-   "price": 49213.8,
+   "price": 49357.7,
    "atr_4h": 920.47142857,
    "bar_ts": 1798747200,
    "lines": [
@@ -14,7 +14,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 7,
+     "touches": 8,
      "fit_points": [
       [
        1795032000,
@@ -61,45 +61,41 @@
      },
      "slope_per_day": -304.667,
      "zone": [
-      48181.505,
-      49078.6
+      48406.98558333,
+      49559.75041667
      ],
-     "zone_lines": 9
+     "zone_lines": 11
     },
     {
-     "id": 3732,
+     "id": 4060,
      "side": "support",
      "kind": "sloped",
      "seed": false,
      "touches": 9,
      "fit_points": [
       [
-       1784563200,
-       65778.9
+       1794729600,
+       66110.0
       ],
       [
-       1784865600,
-       65774.4
+       1794830400,
+       65670.6
       ],
       [
-       1785124800,
-       65722.7
+       1794916800,
+       65425.7
       ],
       [
-       1785412800,
-       65140.0
+       1795075200,
+       64055.8
       ],
       [
-       1785816000,
-       64225.4
+       1795651200,
+       61613.7
       ],
       [
-       1785873600,
-       64510.0
-      ],
-      [
-       1786824000,
-       63141.8
+       1795968000,
+       60972.2
       ]
      ],
      "tf": "4h",
@@ -109,67 +105,71 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1784563200,
-      "price": 66131.96366667
+      "t": 1794729600,
+      "price": 66071.53866667
      },
      "p2": {
       "t": 1798747200,
-      "price": 48115.98533333
+      "price": 47770.62666667
      },
-     "slope_per_day": -109.742,
+     "slope_per_day": -393.568,
      "zone": [
-      47243.37233333,
-      48115.98533333
+      47455.56533333,
+      48353.92866667
      ],
      "zone_lines": 8
     },
     {
-     "id": 3627,
+     "id": 4861,
      "side": "support",
      "kind": "sloped",
      "seed": false,
      "touches": 4,
      "fit_points": [
       [
-       1796414400,
-       41700.0
+       1796400000,
+       40791.6
       ],
       [
-       1797307200,
-       43644.6
+       1797350400,
+       42631.2
       ],
       [
-       1797595200,
-       43807.1
+       1797955200,
+       44928.0
+      ],
+      [
+       1798560000,
+       47673.6
       ]
      ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
+     "tf": "1d",
+     "channel": "parallel",
+     "crossed": false,
      "flipped": false,
      "draw_only": false,
-     "label": "",
+     "label": "平行通道下沿",
      "p1": {
-      "t": 1796414400,
-      "price": 41700.0
+      "t": 1796400000,
+      "price": 40791.6
      },
      "p2": {
       "t": 1798747200,
-      "price": 46781.049
+      "price": 47034.5
      },
-     "slope_per_day": 188.187,
+     "slope_per_day": 229.8,
      "zone": [
-      46781.049,
-      46781.049
+      47034.5,
+      47393.53
      ],
-     "zone_lines": 1
+     "zone_lines": 3
     },
     {
      "id": 4120,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1797436800,
@@ -201,7 +201,7 @@
      "slope_per_day": 449.93913,
      "zone": [
       49306.476805,
-      50214.5025
+      50220.89
      ],
      "zone_lines": 9
     },
@@ -245,53 +245,45 @@
      },
      "slope_per_day": 253.08,
      "zone": [
-      50203.45366667,
+      50290.54,
       50723.332
      ],
      "zone_lines": 7
     },
     {
-     "id": 3629,
+     "id": 4860,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 2,
      "fit_points": [
       [
-       1796558400,
-       47299.8
-      ],
-      [
-       1796731200,
-       48154.9
-      ],
-      [
-       1797076800,
+       1797004800,
        48278.6
       ],
       [
-       1797134400,
-       48719.9
+       1798128000,
+       50666.5
       ]
      ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
+     "tf": "1d",
+     "channel": "parallel",
+     "crossed": false,
      "flipped": false,
      "draw_only": false,
-     "label": "",
+     "label": "平行通道上沿",
      "p1": {
-      "t": 1796558400,
-      "price": 47715.264
+      "t": 1797004800,
+      "price": 48278.6
      },
      "p2": {
       "t": 1798747200,
-      "price": 51352.95333333
+      "price": 51982.9064025
      },
-     "slope_per_day": 143.593,
+     "slope_per_day": 183.684615,
      "zone": [
       51278.796,
-      51684.76
+      51982.9064025
      ],
      "zone_lines": 4
     },
@@ -300,7 +292,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 5,
+     "touches": 6,
      "fit_points": [
       [
        1797336000,
@@ -388,7 +380,7 @@
    ]
   },
   "ETHUSDT": {
-   "price": 1595.76,
+   "price": 1598.8,
    "atr_4h": 31.91214286,
    "bar_ts": 1798747200,
    "lines": [
@@ -397,7 +389,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1797912000,
@@ -424,41 +416,74 @@
      },
      "slope_per_day": 12.568333,
      "zone": [
-      1566.50388567,
-      1596.41
+      1562.765,
+      1596.488
      ],
-     "zone_lines": 5
+     "zone_lines": 7
     },
     {
-     "id": 1016,
+     "id": 4865,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 5,
+     "fit_points": [
+      [
+       1797552000,
+       1414.43
+      ],
+      [
+       1797926400,
+       1447.38
+      ],
+      [
+       1798027200,
+       1482.37
+      ],
+      [
+       1798459200,
+       1527.38
+      ],
+      [
+       1798646400,
+       1548.88
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "收敛楔形下沿",
+     "p1": {
+      "t": 1797552000,
+      "price": 1414.43
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 1561.263557
+     },
+     "slope_per_day": 10.614474,
+     "zone": [
+      1528.51366667,
+      1561.263557
+     ],
+     "zone_lines": 9
+    },
+    {
+     "id": 4672,
      "side": "support",
      "kind": "horizontal",
      "seed": false,
-     "touches": 11,
+     "touches": 8,
      "fit_points": [
-      [
-       1782316800,
-       1551.09
-      ],
       [
        1782388800,
        1531.32
       ],
       [
-       1782676800,
-       1546.4
-      ],
-      [
-       1782734400,
-       1556.04
-      ],
-      [
-       1782864000,
-       1552.15
-      ],
-      [
-       1782907200,
-       1564.24
+       1782475200,
+       1520.38
       ],
       [
        1795233600,
@@ -467,6 +492,18 @@
       [
        1796356800,
        1533.53
+      ],
+      [
+       1797696000,
+       1530.2
+      ],
+      [
+       1798142400,
+       1525.2
+      ],
+      [
+       1798430400,
+       1520.42
       ]
      ],
      "tf": "4h",
@@ -476,19 +513,19 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1782316800,
-      "price": 1546.82
+      "t": 1782388800,
+      "price": 1528.25
      },
      "p2": {
       "t": 1798747200,
-      "price": 1546.82
+      "price": 1528.25
      },
      "slope_per_day": 0.0,
      "zone": [
       1528.25,
-      1555.173
+      1528.25
      ],
-     "zone_lines": 8
+     "zone_lines": 1
     },
     {
      "id": 3985,
@@ -498,8 +535,8 @@
      "touches": 3,
      "fit_points": [
       [
-       1795708800,
-       1754.54
+       1795363200,
+       1844.56
       ],
       [
        1796054400,
@@ -517,17 +554,17 @@
      "draw_only": false,
      "label": "平行通道上沿",
      "p1": {
-      "t": 1795708800,
-      "price": 1754.54
+      "t": 1795363200,
+      "price": 1844.56
      },
      "p2": {
       "t": 1798747200,
-      "price": 1493.328119
+      "price": 1466.15199417
      },
-     "slope_per_day": -7.427826,
+     "slope_per_day": -9.661481,
      "zone": [
-      1493.328119,
-      1493.328119
+      1466.15199417,
+      1466.15199417
      ],
      "zone_lines": 1
     },
@@ -536,7 +573,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 9,
      "fit_points": [
       [
        1796716800,
@@ -583,17 +620,111 @@
      },
      "slope_per_day": 6.758,
      "zone": [
-      1596.488,
+      1602.888,
       1620.993
      ],
-     "zone_lines": 4
+     "zone_lines": 3
+    },
+    {
+     "id": 4864,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 6,
+     "fit_points": [
+      [
+       1796630400,
+       1517.76
+      ],
+      [
+       1796817600,
+       1541.38
+      ],
+      [
+       1797667200,
+       1589.38
+      ],
+      [
+       1798185600,
+       1624.76
+      ],
+      [
+       1798387200,
+       1617.79
+      ],
+      [
+       1798689600,
+       1655.37
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "收敛楔形上沿",
+     "p1": {
+      "t": 1796630400,
+      "price": 1530.80372881
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 1650.39695081
+     },
+     "slope_per_day": 4.881356,
+     "zone": [
+      1643.51733333,
+      1663.388
+     ],
+     "zone_lines": 8
+    },
+    {
+     "id": 3986,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 3,
+     "fit_points": [
+      [
+       1796572800,
+       1415.78
+      ],
+      [
+       1796918400,
+       1410.62
+      ],
+      [
+       1797350400,
+       1308.82
+      ]
+     ],
+     "tf": "1d",
+     "channel": "parallel",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": true,
+     "label": "平行通道下沿",
+     "p1": {
+      "t": 1796572800,
+      "price": 1415.78
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 1116.68815933
+     },
+     "slope_per_day": -11.884444,
+     "zone": [
+      1116.68815933,
+      1116.68815933
+     ],
+     "zone_lines": 1
     },
     {
      "id": 4676,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1796630400,
@@ -616,7 +747,7 @@
      "channel": "wedge",
      "crossed": false,
      "flipped": false,
-     "draw_only": false,
+     "draw_only": true,
      "label": "收敛楔形上沿",
      "p1": {
       "t": 1796630400,
@@ -628,138 +759,15 @@
      },
      "slope_per_day": 5.896667,
      "zone": [
-      1643.51733333,
-      1663.388
-     ],
-     "zone_lines": 7
-    },
-    {
-     "id": 4563,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 4,
-     "fit_points": [
-      [
-       1797422400,
-       1308.82
-      ],
-      [
-       1797926400,
-       1447.38
-      ],
-      [
-       1798027200,
-       1482.37
-      ],
-      [
-       1798372800,
-       1565.95
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1797422400,
-      "price": 1308.82
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 1673.03485933
-     },
-     "slope_per_day": 23.753143,
-     "zone": [
-      1673.03485933,
-      1673.03485933
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 4562,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1797148800,
-       1492.61
-      ],
-      [
-       1797667200,
-       1589.38
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": false,
-     "label": "收敛楔形上沿",
-     "p1": {
-      "t": 1797148800,
-      "price": 1492.61
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 1790.9841605
-     },
-     "slope_per_day": 16.128333,
-     "zone": [
-      1790.9841605,
-      1790.9841605
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 3986,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 3,
-     "fit_points": [
-      [
-       1796572800,
-       1415.78
-      ],
-      [
-       1796918400,
-       1410.62
-      ],
-      [
-       1797436800,
-       1303.65
-      ]
-     ],
-     "tf": "1d",
-     "channel": "parallel",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "平行通道下沿",
-     "p1": {
-      "t": 1796572800,
-      "price": 1415.78
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 1133.58616667
-     },
-     "slope_per_day": -11.213,
-     "zone": [
-      1133.58616667,
-      1133.58616667
+      1663.0883415,
+      1663.0883415
      ],
      "zone_lines": 1
     }
    ]
   },
   "SOLUSDT": {
-   "price": 59.632,
+   "price": 59.785,
    "atr_4h": 1.36235714,
    "bar_ts": 1798747200,
    "lines": [
@@ -768,7 +776,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 6,
+     "touches": 7,
      "fit_points": [
       [
        1797580800,
@@ -799,10 +807,10 @@
      },
      "slope_per_day": 0.323186,
      "zone": [
-      58.01275,
+      58.23483333,
       59.48
      ],
-     "zone_lines": 7
+     "zone_lines": 8
     },
     {
      "id": 3906,
@@ -848,51 +856,10 @@
      },
      "slope_per_day": -0.024,
      "zone": [
-      56.8848975,
+      56.4895,
       58.068
      ],
-     "zone_lines": 4
-    },
-    {
-     "id": 4621,
-     "side": "support",
-     "kind": "horizontal",
-     "seed": false,
-     "touches": 3,
-     "fit_points": [
-      [
-       1797105600,
-       56.793
-      ],
-      [
-       1797206400,
-       56.807
-      ],
-      [
-       1797912000,
-       56.45
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1797105600,
-      "price": 56.68
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 56.68
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      56.68,
-      56.68
-     ],
-     "zone_lines": 1
+     "zone_lines": 6
     },
     {
      "id": 3779,
@@ -940,12 +907,81 @@
      "zone_lines": 2
     },
     {
-     "id": 4709,
+     "id": 2528,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 5,
+     "touches": 8,
      "fit_points": [
+      [
+       1795766400,
+       73.884
+      ],
+      [
+       1795968000,
+       72.862
+      ],
+      [
+       1796328000,
+       70.866
+      ],
+      [
+       1798113600,
+       62.238
+      ],
+      [
+       1798185600,
+       62.649
+      ],
+      [
+       1798387200,
+       61.33
+      ],
+      [
+       1798502400,
+       60.455
+      ],
+      [
+       1798617600,
+       60.92
+      ]
+     ],
+     "tf": "4h",
+     "channel": null,
+     "crossed": true,
+     "flipped": true,
+     "draw_only": false,
+     "label": "",
+     "p1": {
+      "t": 1795766400,
+      "price": 73.46866667
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 59.94466667
+     },
+     "slope_per_day": -0.392,
+     "zone": [
+      59.94466667,
+      60.877
+     ],
+     "zone_lines": 6
+    },
+    {
+     "id": 4880,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 6,
+     "fit_points": [
+      [
+       1796630400,
+       62.93
+      ],
+      [
+       1796817600,
+       63.23
+      ],
       [
        1797969600,
        62.464
@@ -955,123 +991,41 @@
        62.238
       ],
       [
-       1798387200,
-       61.33
+       1798200000,
+       62.447
+      ],
+      [
+       1798675200,
+       62.111
       ]
      ],
      "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1797969600,
-      "price": 62.10733333
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 60.41533333
-     },
-     "slope_per_day": -0.188,
-     "zone": [
-      60.12333333,
-      61.33633333
-     ],
-     "zone_lines": 5
-    },
-    {
-     "id": 4624,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 4,
-     "fit_points": [
-      [
-       1797580800,
-       54.833
-      ],
-      [
-       1797883200,
-       56.583
-      ],
-      [
-       1798027200,
-       57.884
-      ],
-      [
-       1798329600,
-       59.379
-      ]
-     ],
-     "tf": "4h",
-     "channel": "parallel",
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "平行通道下沿",
-     "p1": {
-      "t": 1797580800,
-      "price": 54.833
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 61.914263
-     },
-     "slope_per_day": 0.524538,
-     "zone": [
-      61.914263,
-      62.37158333
-     ],
-     "zone_lines": 5
-    },
-    {
-     "id": 4623,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 3,
-     "fit_points": [
-      [
-       1797249600,
-       58.164
-      ],
-      [
-       1797667200,
-       60.639
-      ],
-      [
-       1797969600,
-       62.464
-      ]
-     ],
-     "tf": "4h",
-     "channel": "parallel",
+     "channel": "wedge",
      "crossed": false,
      "flipped": false,
      "draw_only": false,
-     "label": "平行通道上沿",
+     "label": "收敛楔形上沿",
      "p1": {
-      "t": 1797249600,
-      "price": 58.164
+      "t": 1796630400,
+      "price": 63.13397959
      },
      "p2": {
       "t": 1798747200,
-      "price": 67.108
+      "price": 62.07499159
      },
-     "slope_per_day": 0.516,
+     "slope_per_day": -0.043224,
      "zone": [
-      67.108,
-      67.108
+      61.33633333,
+      62.37158333
      ],
-     "zone_lines": 1
+     "zone_lines": 6
     },
     {
      "id": 4711,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1796572800,
@@ -1110,11 +1064,60 @@
       62.19512067
      ],
      "zone_lines": 1
+    },
+    {
+     "id": 4881,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 5,
+     "fit_points": [
+      [
+       1797883200,
+       56.583
+      ],
+      [
+       1798027200,
+       57.884
+      ],
+      [
+       1798444800,
+       58.329
+      ],
+      [
+       1798560000,
+       58.654
+      ],
+      [
+       1798732800,
+       59.004
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": true,
+     "label": "收敛楔形下沿",
+     "p1": {
+      "t": 1797883200,
+      "price": 57.01275
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 59.03775
+     },
+     "slope_per_day": 0.2025,
+     "zone": [
+      59.03775,
+      59.03775
+     ],
+     "zone_lines": 1
     }
    ]
   },
   "NVDAUSDT": {
-   "price": 134.96,
+   "price": 134.76,
    "atr_4h": 1.66357143,
    "bar_ts": 1798747200,
    "lines": [
@@ -1123,7 +1126,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 9,
      "fit_points": [
       [
        1794916800,
@@ -1262,6 +1265,43 @@
      "zone_lines": 4
     },
     {
+     "id": 4141,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 2,
+     "fit_points": [
+      [
+       1795190400,
+       124.9
+      ],
+      [
+       1797436800,
+       118.39
+      ]
+     ],
+     "tf": "1d",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "收敛楔形下沿",
+     "p1": {
+      "t": 1795190400,
+      "price": 124.9
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 114.59248417
+     },
+     "slope_per_day": -0.250385,
+     "zone": [
+      114.59248417,
+      114.59248417
+     ],
+     "zone_lines": 1
+    },
+    {
      "id": 4140,
      "side": "resistance",
      "kind": "sloped",
@@ -1344,7 +1384,7 @@
      "zone_lines": 3
     },
     {
-     "id": 2393,
+     "id": 3172,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
@@ -1456,10 +1496,10 @@
      },
      "slope_per_day": -0.891429,
      "zone": [
-      145.9028245,
+      144.61,
       145.9028245
      ],
-     "zone_lines": 1
+     "zone_lines": 2
     },
     {
      "id": 3874,
@@ -1499,43 +1539,6 @@
      "zone": [
       107.9753505,
       107.9753505
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 4141,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1795190400,
-       124.9
-      ],
-      [
-       1797436800,
-       118.39
-      ]
-     ],
-     "tf": "1d",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1795190400,
-      "price": 124.9
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 114.59248417
-     },
-     "slope_per_day": -0.250385,
-     "zone": [
-      114.59248417,
-      114.59248417
      ],
      "zone_lines": 1
     },
@@ -1587,7 +1590,7 @@
    ]
   },
   "AMDUSDT": {
-   "price": 466.49,
+   "price": 466.13,
    "atr_4h": 6.59071429,
    "bar_ts": 1798747200,
    "lines": [
@@ -1627,6 +1630,47 @@
       466.12
      ],
      "zone_lines": 9
+    },
+    {
+     "id": 4847,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 3,
+     "fit_points": [
+      [
+       1797998400,
+       467.84
+      ],
+      [
+       1798430400,
+       464.14
+      ],
+      [
+       1798732800,
+       459.75
+      ]
+     ],
+     "tf": "4h",
+     "channel": "parallel",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "平行通道下沿",
+     "p1": {
+      "t": 1797998400,
+      "price": 467.84
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 459.59137
+     },
+     "slope_per_day": -0.951765,
+     "zone": [
+      453.094,
+      459.59137
+     ],
+     "zone_lines": 3
     },
     {
      "id": 2337,
@@ -1680,133 +1724,88 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      450.12,
-      456.96
+      447.96666667,
+      452.81
      ],
      "zone_lines": 4
     },
     {
-     "id": 3310,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 4,
-     "fit_points": [
-      [
-       1797811200,
-       501.44
-      ],
-      [
-       1797868800,
-       494.96
-      ],
-      [
-       1798257600,
-       476.56
-      ],
-      [
-       1798430400,
-       464.14
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1797811200,
-      "price": 500.43866667
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 446.34783333
-     },
-     "slope_per_day": -4.993,
-     "zone": [
-      444.55083333,
-      447.96666667
-     ],
-     "zone_lines": 3
-    },
-    {
-     "id": 3700,
+     "id": 3959,
      "side": "support",
      "kind": "sloped",
      "seed": false,
      "touches": 3,
      "fit_points": [
       [
-       1795622400,
-       371.07
+       1795536000,
+       372.26
       ],
       [
-       1796976000,
+       1796918400,
        395.79
       ],
       [
-       1797336000,
+       1797264000,
        404.41
       ]
      ],
-     "tf": "4h",
+     "tf": "1d",
      "channel": "wedge",
      "crossed": false,
      "flipped": false,
      "draw_only": false,
      "label": "收敛楔形下沿",
      "p1": {
-      "t": 1795622400,
-      "price": 371.07
+      "t": 1795536000,
+      "price": 372.26
      },
      "p2": {
       "t": 1798747200,
-      "price": 431.866456
+      "price": 432.00541667
      },
-     "slope_per_day": 1.681008,
+     "slope_per_day": 1.6075,
      "zone": [
-      431.866456,
+      432.00541667,
       432.00541667
      ],
-     "zone_lines": 2
+     "zone_lines": 1
     },
     {
-     "id": 3699,
+     "id": 3958,
      "side": "support",
      "kind": "sloped",
      "seed": false,
      "touches": 2,
      "fit_points": [
       [
-       1796846400,
-       447.95
+       1795017600,
+       556.01
       ],
       [
-       1797249600,
-       439.39
+       1796313600,
+       504.83
       ]
      ],
-     "tf": "4h",
+     "tf": "1d",
      "channel": "wedge",
      "crossed": true,
      "flipped": true,
      "draw_only": false,
      "label": "收敛楔形上沿",
      "p1": {
-      "t": 1796846400,
-      "price": 447.95
+      "t": 1795017600,
+      "price": 556.01
      },
      "p2": {
       "t": 1798747200,
-      "price": 407.595708
+      "price": 408.72533333
      },
-     "slope_per_day": -1.834286,
+     "slope_per_day": -3.412,
      "zone": [
-      407.595708,
+      408.72533333,
       408.72533333
      ],
-     "zone_lines": 2
+     "zone_lines": 1
     },
     {
      "id": 3469,
@@ -1923,53 +1922,41 @@
      "zone_lines": 6
     },
     {
-     "id": 717,
+     "id": 4846,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 9,
+     "touches": 2,
      "fit_points": [
       [
-       1793736000,
-       533.04
+       1798056000,
+       490.69
       ],
       [
-       1794686400,
-       525.31
-      ],
-      [
-       1794830400,
-       527.12
-      ],
-      [
-       1794873600,
-       523.48
-      ],
-      [
-       1796342400,
-       504.83
+       1798632000,
+       488.45
       ]
      ],
      "tf": "4h",
-     "channel": null,
-     "crossed": true,
+     "channel": "parallel",
+     "crossed": false,
      "flipped": false,
      "draw_only": false,
-     "label": "",
+     "label": "平行通道上沿",
      "p1": {
-      "t": 1793736000,
-      "price": 534.605
+      "t": 1798056000,
+      "price": 490.69
      },
      "p2": {
       "t": 1798747200,
-      "price": 485.595
+      "price": 488.002
      },
-     "slope_per_day": -0.845,
+     "slope_per_day": -0.336,
      "zone": [
       485.1,
-      486.847
+      488.002
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 1763,
@@ -2029,87 +2016,50 @@
      "zone_lines": 1
     },
     {
-     "id": 4104,
+     "id": 4848,
      "side": "resistance",
-     "kind": "sloped",
+     "kind": "horizontal",
      "seed": false,
      "touches": 3,
      "fit_points": [
       [
-       1795363200,
-       481.58
+       1792252800,
+       512.89
       ],
       [
-       1796313600,
-       504.83
+       1792684800,
+       502.33
       ],
       [
-       1797782400,
-       518.83
+       1792944000,
+       511.17
       ]
      ],
      "tf": "1d",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": false,
-     "label": "收敛楔形上沿",
-     "p1": {
-      "t": 1795363200,
-      "price": 481.58
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 533.68564917
-     },
-     "slope_per_day": 1.330357,
-     "zone": [
-      533.68564917,
-      533.68564917
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 4105,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1796918400,
-       395.79
-      ],
-      [
-       1798387200,
-       464.14
-      ]
-     ],
-     "tf": "1d",
-     "channel": "wedge",
+     "channel": null,
      "crossed": true,
      "flipped": true,
-     "draw_only": true,
-     "label": "收敛楔形下沿",
+     "draw_only": false,
+     "label": "",
      "p1": {
-      "t": 1796918400,
-      "price": 395.79
+      "t": 1792252800,
+      "price": 504.63
      },
      "p2": {
       "t": 1798747200,
-      "price": 480.892446
+      "price": 504.63
      },
-     "slope_per_day": 4.020588,
+     "slope_per_day": 0.0,
      "zone": [
-      480.892446,
-      480.892446
+      504.63,
+      504.63
      ],
      "zone_lines": 1
     }
    ]
   },
   "SKHYNIXUSDT": {
-   "price": 820.04,
+   "price": 819.13,
    "atr_4h": 12.11,
    "bar_ts": 1798747200,
    "lines": [
@@ -2118,7 +2068,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 5,
+     "touches": 6,
      "fit_points": [
       [
        1796414400,
@@ -2145,55 +2095,51 @@
      },
      "slope_per_day": -4.292308,
      "zone": [
-      810.23133333,
-      831.285
+      806.6,
+      814.95333333
      ],
-     "zone_lines": 5
+     "zone_lines": 6
     },
     {
-     "id": 4823,
+     "id": 2752,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 7,
      "fit_points": [
       [
-       1797552000,
-       896.83
+       1796299200,
+       988.04
       ],
       [
-       1797940800,
-       864.22
+       1796860800,
+       945.34
       ],
       [
-       1798459200,
-       830.15
-      ],
-      [
-       1798646400,
-       820.69
+       1797105600,
+       913.72
       ]
      ],
      "tf": "4h",
-     "channel": "parallel",
-     "crossed": false,
+     "channel": null,
+     "crossed": true,
      "flipped": false,
      "draw_only": false,
-     "label": "平行通道下沿",
+     "label": "",
      "p1": {
-      "t": 1797552000,
-      "price": 896.83
+      "t": 1796299200,
+      "price": 988.04
      },
      "p2": {
       "t": 1798747200,
-      "price": 808.98174867
+      "price": 801.91833333
      },
-     "slope_per_day": -6.350476,
+     "slope_per_day": -6.569,
      "zone": [
       797.428,
-      808.98174867
+      801.91833333
      ],
-     "zone_lines": 4
+     "zone_lines": 2
     },
     {
      "id": 4196,
@@ -2239,67 +2185,47 @@
      },
      "slope_per_day": -14.087,
      "zone": [
-      790.82866667,
+      789.298,
       790.82866667
      ],
-     "zone_lines": 1
+     "zone_lines": 2
     },
     {
-     "id": 4441,
+     "id": 4822,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 2,
      "fit_points": [
       [
-       1796198400,
-       954.47
+       1797984000,
+       909.86
       ],
       [
-       1796371200,
-       946.08
-      ],
-      [
-       1796745600,
-       927.98
-      ],
-      [
-       1796803200,
-       928.32
-      ],
-      [
-       1797062400,
-       915.07
-      ],
-      [
-       1797105600,
-       913.72
-      ],
-      [
-       1798027200,
-       870.26
+       1798113600,
+       896.64
       ]
      ],
      "tf": "4h",
-     "channel": null,
+     "channel": "wedge",
      "crossed": true,
-     "flipped": true,
+     "flipped": false,
      "draw_only": false,
-     "label": "",
+     "label": "收敛楔形上沿",
      "p1": {
-      "t": 1796198400,
-      "price": 956.969
+      "t": 1797984000,
+      "price": 909.86
      },
      "p2": {
       "t": 1798747200,
-      "price": 832.78875
+      "price": 832.00889183
      },
-     "slope_per_day": -4.2095,
+     "slope_per_day": -8.813333,
      "zone": [
-      832.78875,
+      832.00889183,
       842.4355
      ],
-     "zone_lines": 2
+     "zone_lines": 3
     },
     {
      "id": 3881,
@@ -2355,7 +2281,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": true,
-     "touches": 8,
+     "touches": 9,
      "fit_points": [
       [
        1782662400,
@@ -2391,9 +2317,9 @@
      "slope_per_day": -5.3333,
      "zone": [
       858.43983333,
-      868.98186
+      862.89524583
      ],
-     "zone_lines": 4
+     "zone_lines": 3
     },
     {
      "id": 4201,
@@ -2474,46 +2400,58 @@
      "zone_lines": 1
     },
     {
-     "id": 4822,
-     "side": "resistance",
+     "id": 4823,
+     "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 2,
+     "touches": 5,
      "fit_points": [
       [
-       1797883200,
-       931.34
+       1797552000,
+       896.83
       ],
       [
-       1798502400,
-       886.65
+       1797940800,
+       864.22
+      ],
+      [
+       1798459200,
+       830.15
+      ],
+      [
+       1798646400,
+       820.69
+      ],
+      [
+       1798732800,
+       812.61
       ]
      ],
      "tf": "4h",
-     "channel": "parallel",
+     "channel": "wedge",
      "crossed": false,
      "flipped": false,
      "draw_only": true,
-     "label": "平行通道上沿",
+     "label": "收敛楔形下沿",
      "p1": {
-      "t": 1797883200,
-      "price": 931.34
+      "t": 1797552000,
+      "price": 896.83
      },
      "p2": {
       "t": 1798747200,
-      "price": 868.98186
+      "price": 808.98174867
      },
-     "slope_per_day": -6.235814,
+     "slope_per_day": -6.350476,
      "zone": [
-      868.98186,
-      868.98186
+      808.98174867,
+      808.98174867
      ],
      "zone_lines": 1
     }
    ]
   },
   "INTCUSDT": {
-   "price": 55.36,
+   "price": 55.3,
    "atr_4h": 0.75857143,
    "bar_ts": 1798747200,
    "lines": [
@@ -2522,7 +2460,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1797595200,
@@ -2557,10 +2495,10 @@
      },
      "slope_per_day": -0.079322,
      "zone": [
-      54.629,
+      54.60066667,
       55.235
      ],
-     "zone_lines": 9
+     "zone_lines": 10
     },
     {
      "id": 1839,
@@ -2610,8 +2548,8 @@
      },
      "slope_per_day": -0.049,
      "zone": [
-      53.85866667,
-      54.60066667
+      53.791,
+      54.38616667
      ],
      "zone_lines": 6
     },
@@ -2667,51 +2605,10 @@
      },
      "slope_per_day": -0.077,
      "zone": [
-      53.04366667,
-      53.791
+      52.68566667,
+      53.37733333
      ],
-     "zone_lines": 4
-    },
-    {
-     "id": 2371,
-     "side": "support",
-     "kind": "horizontal",
-     "seed": false,
-     "touches": 5,
-     "fit_points": [
-      [
-       1794844800,
-       52.5
-      ],
-      [
-       1795190400,
-       51.15
-      ],
-      [
-       1795622400,
-       49.25
-      ]
-     ],
-     "tf": "1d",
-     "channel": null,
-     "crossed": false,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1794844800,
-      "price": 49.855
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 49.855
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      49.855,
-      49.855
-     ],
-     "zone_lines": 1
+     "zone_lines": 7
     },
     {
      "id": 4274,
@@ -2749,10 +2646,10 @@
      },
      "slope_per_day": -0.323182,
      "zone": [
-      47.61521633,
+      47.06191667,
       47.61521633
      ],
-     "zone_lines": 1
+     "zone_lines": 2
     },
     {
      "id": 2489,
@@ -3118,33 +3015,66 @@
    ]
   },
   "ANTUSDT": {
-   "price": 143.37,
+   "price": 143.33,
    "atr_4h": 3.80214286,
    "bar_ts": 1798747200,
    "lines": [
     {
-     "id": 3814,
+     "id": 3960,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 5,
+     "fit_points": [
+      [
+       1796515200,
+       125.48
+      ],
+      [
+       1797595200,
+       136.22
+      ],
+      [
+       1797854400,
+       136.8
+      ],
+      [
+       1797955200,
+       135.33
+      ],
+      [
+       1798732800,
+       142.12
+      ]
+     ],
+     "tf": "4h",
+     "channel": null,
+     "crossed": true,
+     "flipped": false,
+     "draw_only": false,
+     "label": "",
+     "p1": {
+      "t": 1796515200,
+      "price": 126.175
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 143.63833333
+     },
+     "slope_per_day": 0.676,
+     "zone": [
+      143.0775,
+      143.63833333
+     ],
+     "zone_lines": 2
+    },
+    {
+     "id": 4853,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 7,
+     "touches": 3,
      "fit_points": [
-      [
-       1795233600,
-       85.23
-      ],
-      [
-       1795392000,
-       88.28
-      ],
-      [
-       1796126400,
-       101.41
-      ],
-      [
-       1797105600,
-       119.42
-      ],
       [
        1797436800,
        125.77
@@ -3152,28 +3082,32 @@
       [
        1797955200,
        135.33
+      ],
+      [
+       1798632000,
+       147.77
       ]
      ],
      "tf": "4h",
-     "channel": null,
+     "channel": "wedge",
      "crossed": true,
      "flipped": true,
      "draw_only": false,
-     "label": "",
+     "label": "收敛楔形下沿",
      "p1": {
-      "t": 1795233600,
-      "price": 85.80216667
+      "t": 1797436800,
+      "price": 125.77
      },
      "p2": {
       "t": 1798747200,
-      "price": 149.52683333
+      "price": 149.89047517
      },
-     "slope_per_day": 1.567,
+     "slope_per_day": 1.590361,
      "zone": [
       146.17433333,
-      149.52683333
+      149.89047517
      ],
-     "zone_lines": 4
+     "zone_lines": 5
     },
     {
      "id": 4787,
@@ -3221,87 +3155,46 @@
      "zone_lines": 1
     },
     {
-     "id": 3964,
+     "id": 4852,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 2,
      "fit_points": [
       [
-       1797321600,
-       122.91
+       1798200000,
+       158.32
       ],
       [
-       1797854400,
-       136.8
+       1798675200,
+       157.45
       ]
      ],
      "tf": "4h",
-     "channel": "parallel",
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "平行通道下沿",
-     "p1": {
-      "t": 1797321600,
-      "price": 122.91
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 160.075128
-     },
-     "slope_per_day": 2.252432,
-     "zone": [
-      160.075128,
-      160.075128
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 3963,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 3,
-     "fit_points": [
-      [
-       1796342400,
-       125.31
-      ],
-      [
-       1796443200,
-       128.0
-      ],
-      [
-       1797624000,
-       159.9
-      ]
-     ],
-     "tf": "4h",
-     "channel": "parallel",
+     "channel": "wedge",
      "crossed": false,
      "flipped": false,
-     "draw_only": true,
-     "label": "平行通道上沿",
+     "draw_only": false,
+     "label": "收敛楔形上沿",
      "p1": {
-      "t": 1796342400,
-      "price": 125.31
+      "t": 1798200000,
+      "price": 158.32
      },
      "p2": {
       "t": 1798747200,
-      "price": 190.21482833
+      "price": 158.82666667
      },
-     "slope_per_day": 2.33191,
+     "slope_per_day": 0.08,
      "zone": [
-      190.21482833,
-      190.21482833
+      158.82666667,
+      158.82666667
      ],
      "zone_lines": 1
     }
    ]
   },
   "SPCXUSDT": {
-   "price": 152.89,
+   "price": 153.12,
    "atr_4h": 2.24785714,
    "bar_ts": 1798747200,
    "lines": [
@@ -3310,7 +3203,7 @@
      "side": "support",
      "kind": "horizontal",
      "seed": false,
-     "touches": 9,
+     "touches": 10,
      "fit_points": [
       [
        1788494400,
@@ -3357,17 +3250,17 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      150.53933333,
-      152.444
+      151.37566667,
+      152.82166667
      ],
-     "zone_lines": 5
+     "zone_lines": 4
     },
     {
      "id": 4831,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1797292800,
@@ -3402,8 +3295,8 @@
      },
      "slope_per_day": 0.204894,
      "zone": [
-      147.9,
-      150.07
+      148.49,
+      150.56766667
      ],
      "zone_lines": 10
     },
@@ -3447,8 +3340,8 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      145.33,
-      147.277
+      145.99,
+      148.02983333
      ],
      "zone_lines": 6
     },
@@ -3537,10 +3430,10 @@
      },
      "slope_per_day": 0.599143,
      "zone": [
-      152.82166667,
+      153.35466667,
       154.59
      ],
-     "zone_lines": 9
+     "zone_lines": 8
     },
     {
      "id": 4770,
@@ -3611,7 +3504,7 @@
      },
      "slope_per_day": 0.32625,
      "zone": [
-      159.28,
+      159.36933333,
       159.856875
      ],
      "zone_lines": 3
@@ -3701,36 +3594,48 @@
    ]
   },
   "ABNBUSDT": {
-   "price": 178.31,
+   "price": 178.53,
    "atr_4h": 1.40928571,
    "bar_ts": 1798747200,
    "lines": [
     {
-     "id": 2310,
+     "id": 1693,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 5,
+     "touches": 12,
      "fit_points": [
       [
-       1797076800,
-       189.3
+       1794412800,
+       179.29
       ],
       [
-       1797940800,
-       183.5
+       1794484800,
+       179.9
       ],
       [
-       1798084800,
-       182.98
+       1794571200,
+       180.38
       ],
       [
-       1798459200,
-       181.32
+       1794830400,
+       179.11
       ],
       [
-       1798646400,
-       180.11
+       1795003200,
+       179.75
+      ],
+      [
+       1795867200,
+       178.97
+      ],
+      [
+       1795910400,
+       178.97
+      ],
+      [
+       1796385600,
+       179.93
       ]
      ],
      "tf": "4h",
@@ -3740,19 +3645,19 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1797076800,
-      "price": 189.605
+      "t": 1794412800,
+      "price": 179.78
      },
      "p2": {
       "t": 1798747200,
-      "price": 178.51733333
+      "price": 178.32516667
      },
-     "slope_per_day": -0.5735,
+     "slope_per_day": -0.029,
      "zone": [
       177.3,
-      178.51733333
+      178.34966667
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 1540,
@@ -3888,8 +3793,8 @@
      },
      "slope_per_day": -0.153333,
      "zone": [
-      178.32516667,
-      179.73556
+      178.88066667,
+      180.05
      ],
      "zone_lines": 8
     },
@@ -3929,65 +3834,8 @@
      },
      "slope_per_day": -0.046,
      "zone": [
-      179.8875,
-      181.16666667
-     ],
-     "zone_lines": 4
-    },
-    {
-     "id": 1699,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 15,
-     "fit_points": [
-      [
-       1794412800,
-       179.29
-      ],
-      [
-       1794484800,
-       179.9
-      ],
-      [
-       1794571200,
-       180.38
-      ],
-      [
-       1794830400,
-       179.11
-      ],
-      [
-       1795003200,
-       179.75
-      ],
-      [
-       1796385600,
-       179.93
-      ],
-      [
-       1796515200,
-       180.3
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1794412800,
-      "price": 179.785
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 181.4405
-     },
-     "slope_per_day": 0.033,
-     "zone": [
-      181.31,
-      182.7705
+      180.72984967,
+      181.85166667
      ],
      "zone_lines": 7
     },
@@ -4031,21 +3879,62 @@
      },
      "slope_per_day": -0.447692,
      "zone": [
-      182.745,
+      182.66,
       184.01
      ],
-     "zone_lines": 7
+     "zone_lines": 8
     },
     {
-     "id": 4228,
+     "id": 3388,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
      "touches": 4,
      "fit_points": [
       [
-       1794153600,
-       198.1
+       1795536000,
+       166.3
+      ],
+      [
+       1797350400,
+       178.27
+      ],
+      [
+       1797782400,
+       181.32
+      ]
+     ],
+     "tf": "1d",
+     "channel": "wedge",
+     "crossed": true,
+     "flipped": true,
+     "draw_only": false,
+     "label": "收敛楔形下沿",
+     "p1": {
+      "t": 1795536000,
+      "price": 166.3
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 187.770886
+     },
+     "slope_per_day": 0.577692,
+     "zone": [
+      187.34661633,
+      187.770886
+     ],
+     "zone_lines": 2
+    },
+    {
+     "id": 3387,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 3,
+     "fit_points": [
+      [
+       1794758400,
+       189.18
       ],
       [
        1796832000,
@@ -4054,10 +3943,6 @@
       [
        1797177600,
        191.28
-      ],
-      [
-       1797955200,
-       187.44
       ]
      ],
      "tf": "1d",
@@ -4067,54 +3952,17 @@
      "draw_only": false,
      "label": "收敛楔形上沿",
      "p1": {
-      "t": 1794153600,
-      "price": 198.1
+      "t": 1794758400,
+      "price": 189.18
      },
      "p2": {
       "t": 1798747200,
-      "price": 187.34661633
+      "price": 194.27758483
      },
-     "slope_per_day": -0.202258,
+     "slope_per_day": 0.110417,
      "zone": [
-      186.09,
-      187.34661633
-     ],
-     "zone_lines": 4
-    },
-    {
-     "id": 4229,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1793376000,
-       164.08
-      ],
-      [
-       1795363200,
-       170.24
-      ]
-     ],
-     "tf": "1d",
-     "channel": "wedge",
-     "crossed": true,
-     "flipped": true,
-     "draw_only": true,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1793376000,
-      "price": 164.08
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 180.72984967
-     },
-     "slope_per_day": 0.267826,
-     "zone": [
-      180.72984967,
-      180.72984967
+      194.27758483,
+      194.27758483
      ],
      "zone_lines": 1
     },
@@ -4170,7 +4018,7 @@
    ]
   },
   "ADBEUSDT": {
-   "price": 201.81,
+   "price": 201.88,
    "atr_4h": 1.19642857,
    "bar_ts": 1798747200,
    "lines": [
@@ -4214,17 +4062,17 @@
      },
      "slope_per_day": -0.738,
      "zone": [
-      201.12,
+      200.75066667,
       201.746
      ],
-     "zone_lines": 4
+     "zone_lines": 5
     },
     {
      "id": 1720,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 9,
      "fit_points": [
       [
        1795118400,
@@ -4525,8 +4373,8 @@
        207.61
       ],
       [
-       1798315200,
-       209.13
+       1798243200,
+       208.73
       ],
       [
        1798545600,
@@ -4541,16 +4389,16 @@
      "label": "",
      "p1": {
       "t": 1797854400,
-      "price": 208.035
+      "price": 208.085
      },
      "p2": {
       "t": 1798747200,
-      "price": 208.035
+      "price": 208.085
      },
      "slope_per_day": 0.0,
      "zone": [
       206.88,
-      208.035
+      208.085
      ],
      "zone_lines": 4
     },
@@ -4762,7 +4610,7 @@
    ]
   },
   "AMATUSDT": {
-   "price": 286.35,
+   "price": 286.03,
    "atr_4h": 3.77714286,
    "bar_ts": 1798747200,
    "lines": [
@@ -4771,7 +4619,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 11,
+     "touches": 13,
      "fit_points": [
       [
        1793764800,
@@ -4822,13 +4670,13 @@
      },
      "slope_per_day": -1.386,
      "zone": [
-      283.7625,
-      286.40466667
+      281.81066667,
+      285.424
      ],
-     "zone_lines": 5
+     "zone_lines": 7
     },
     {
-     "id": 1742,
+     "id": 2444,
      "side": "support",
      "kind": "sloped",
      "seed": false,
@@ -4837,10 +4685,6 @@
       [
        1793088000,
        381.73
-      ],
-      [
-       1793649600,
-       374.5
       ],
       [
        1794312000,
@@ -4879,63 +4723,18 @@
      "label": "",
      "p1": {
       "t": 1793088000,
-      "price": 381.21066667
+      "price": 381.15616667
      },
      "p2": {
       "t": 1798747200,
-      "price": 282.24016667
+      "price": 280.48266667
      },
-     "slope_per_day": -1.511,
-     "zone": [
-      278.442863,
-      282.378
-     ],
-     "zone_lines": 6
-    },
-    {
-     "id": 4237,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 4,
-     "fit_points": [
-      [
-       1794744000,
-       360.91
-      ],
-      [
-       1796299200,
-       326.21
-      ],
-      [
-       1797955200,
-       293.34
-      ],
-      [
-       1798027200,
-       291.41
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1794744000,
-      "price": 359.71366667
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 277.10133333
-     },
-     "slope_per_day": -1.783,
+     "slope_per_day": -1.537,
      "zone": [
       277.10133333,
-      277.10133333
+      280.48266667
      ],
-     "zone_lines": 1
+     "zone_lines": 4
     },
     {
      "id": 3026,
@@ -4973,10 +4772,10 @@
      },
      "slope_per_day": -0.161875,
      "zone": [
-      287.584,
-      291.15715367
+      286.40466667,
+      288.31947883
      ],
-     "zone_lines": 7
+     "zone_lines": 4
     },
     {
      "id": 4730,
@@ -5018,74 +4817,54 @@
      },
      "slope_per_day": 0.078,
      "zone": [
-      291.73116667,
-      295.03683333
+      290.28,
+      293.48
      ],
-     "zone_lines": 10
+     "zone_lines": 9
     },
     {
-     "id": 3018,
+     "id": 4103,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 2,
      "fit_points": [
       [
-       1794830400,
-       345.59
+       1797379200,
+       288.35
       ],
       [
-       1795003200,
-       343.07
-      ],
-      [
-       1796097600,
-       329.62
-      ],
-      [
-       1796212800,
-       326.98
-      ],
-      [
-       1796299200,
-       326.21
-      ],
-      [
-       1797537600,
-       314.55
-      ],
-      [
-       1797595200,
-       311.82
+       1798027200,
+       291.41
       ]
      ],
      "tf": "4h",
-     "channel": null,
+     "channel": "wedge",
      "crossed": true,
      "flipped": true,
      "draw_only": false,
-     "label": "",
+     "label": "收敛楔形下沿",
      "p1": {
-      "t": 1794830400,
-      "price": 345.59
+      "t": 1797379200,
+      "price": 288.35
      },
      "p2": {
       "t": 1798747200,
-      "price": 297.76333333
+      "price": 294.81
      },
-     "slope_per_day": -1.055,
+     "slope_per_day": 0.408,
      "zone": [
-      297.76333333,
-      300.61816667
+      294.44,
+      298.082
      ],
-     "zone_lines": 4
+     "zone_lines": 6
     },
     {
      "id": 3025,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1794585600,
@@ -5120,10 +4899,10 @@
      },
      "slope_per_day": -1.46,
      "zone": [
-      301.84666667,
+      298.40833333,
       301.84666667
      ],
-     "zone_lines": 1
+     "zone_lines": 3
     },
     {
      "id": 4729,
@@ -5169,11 +4948,52 @@
       315.8327925
      ],
      "zone_lines": 3
+    },
+    {
+     "id": 4102,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 4,
+     "fit_points": [
+      [
+       1795089600,
+       368.45
+      ],
+      [
+       1796313600,
+       350.0
+      ],
+      [
+       1797753600,
+       328.48
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": true,
+     "label": "收敛楔形上沿",
+     "p1": {
+      "t": 1795089600,
+      "price": 368.45
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 313.572284
+     },
+     "slope_per_day": -1.296324,
+     "zone": [
+      313.572284,
+      313.572284
+     ],
+     "zone_lines": 1
     }
    ]
   },
   "ARMUSDT": {
-   "price": 171.48,
+   "price": 171.21,
    "atr_4h": 2.92785714,
    "bar_ts": 1798747200,
    "lines": [
@@ -5182,7 +5002,7 @@
      "side": "support",
      "kind": "horizontal",
      "seed": false,
-     "touches": 7,
+     "touches": 8,
      "fit_points": [
       [
        1793980800,
@@ -5362,49 +5182,49 @@
      "zone_lines": 2
     },
     {
-     "id": 2796,
+     "id": 3318,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
      "touches": 4,
      "fit_points": [
       [
-       1794787200,
-       192.08
+       1796976000,
+       147.68
       ],
       [
-       1795003200,
-       191.97
+       1797278400,
+       151.53
       ],
       [
-       1795075200,
-       192.69
+       1797379200,
+       154.53
       ],
       [
-       1796313600,
-       186.02
+       1798646400,
+       173.62
       ]
      ],
      "tf": "4h",
      "channel": null,
      "crossed": true,
-     "flipped": false,
+     "flipped": true,
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1794787200,
-      "price": 192.95
+      "t": 1796976000,
+      "price": 148.435
      },
      "p2": {
       "t": 1798747200,
-      "price": 174.98333333
+      "price": 175.864
      },
-     "slope_per_day": -0.392,
+     "slope_per_day": 1.338,
      "zone": [
       174.98333333,
-      174.98333333
+      175.864
      ],
-     "zone_lines": 1
+     "zone_lines": 2
     },
     {
      "id": 2140,
@@ -5573,7 +5393,7 @@
    ]
   },
   "ASMLUSDT": {
-   "price": 1358.23,
+   "price": 1357.3,
    "atr_4h": 11.46214286,
    "bar_ts": 1798747200,
    "lines": [
@@ -5653,7 +5473,7 @@
       1332.656,
       1338.51189467
      ],
-     "zone_lines": 5
+     "zone_lines": 6
     },
     {
      "id": 2143,
@@ -5747,7 +5567,7 @@
       1303.82,
       1312.0965
      ],
-     "zone_lines": 6
+     "zone_lines": 5
     },
     {
      "id": 2724,
@@ -5836,7 +5656,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 5,
+     "touches": 6,
      "fit_points": [
       [
        1795651200,
@@ -5915,48 +5735,52 @@
       1386.901,
       1393.91933333
      ],
-     "zone_lines": 2
+     "zone_lines": 3
     },
     {
-     "id": 4736,
+     "id": 3969,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
-       1794499200,
-       1533.7
+       1793548800,
+       1603.32
       ],
       [
-       1797811200,
+       1794326400,
+       1574.8
+      ],
+      [
+       1797782400,
        1437.29
       ],
       [
-       1798531200,
+       1798473600,
        1416.04
       ]
      ],
-     "tf": "4h",
+     "tf": "1d",
      "channel": "wedge",
      "crossed": false,
      "flipped": false,
      "draw_only": false,
      "label": "收敛楔形上沿",
      "p1": {
-      "t": 1794499200,
-      "price": 1533.7
+      "t": 1793548800,
+      "price": 1603.32
      },
      "p2": {
       "t": 1798747200,
-      "price": 1409.73677167
+      "price": 1405.63555767
      },
-     "slope_per_day": -2.521286,
+     "slope_per_day": -3.285614,
      "zone": [
-      1399.45325217,
-      1409.73677167
+      1405.63555767,
+      1412.50066667
      ],
-     "zone_lines": 3
+     "zone_lines": 5
     },
     {
      "id": 4171,
@@ -6039,108 +5863,14 @@
       1263.15859967
      ],
      "zone_lines": 1
-    },
-    {
-     "id": 4737,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1795622400,
-       1237.45
-      ],
-      [
-       1796961600,
-       1237.22
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1795622400,
-      "price": 1237.45
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 1236.91332283
-     },
-     "slope_per_day": -0.014839,
-     "zone": [
-      1236.91332283,
-      1236.91332283
-     ],
-     "zone_lines": 1
     }
    ]
   },
   "AVGOUSDT": {
-   "price": 388.33,
+   "price": 387.82,
    "atr_4h": 4.405,
    "bar_ts": 1798747200,
    "lines": [
-    {
-     "id": 3480,
-     "side": "support",
-     "kind": "horizontal",
-     "seed": false,
-     "touches": 10,
-     "fit_points": [
-      [
-       1781524800,
-       388.97
-      ],
-      [
-       1783598400,
-       388.47
-      ],
-      [
-       1784131200,
-       387.37
-      ],
-      [
-       1784808000,
-       386.95
-      ],
-      [
-       1785614400,
-       387.32
-      ],
-      [
-       1786723200,
-       389.38
-      ],
-      [
-       1797696000,
-       389.24
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1781524800,
-      "price": 388.24
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 388.24
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      384.3785,
-      388.24
-     ],
-     "zone_lines": 3
-    },
     {
      "id": 4055,
      "side": "support",
@@ -6197,8 +5927,65 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      376.98,
-      381.11
+      381.11,
+      384.88
+     ],
+     "zone_lines": 3
+    },
+    {
+     "id": 3325,
+     "side": "support",
+     "kind": "horizontal",
+     "seed": false,
+     "touches": 8,
+     "fit_points": [
+      [
+       1780848000,
+       376.43
+      ],
+      [
+       1781265600,
+       377.94
+      ],
+      [
+       1781640000,
+       376.4
+      ],
+      [
+       1782316800,
+       377.47
+      ],
+      [
+       1784721600,
+       377.75
+      ],
+      [
+       1785758400,
+       375.61
+      ],
+      [
+       1787054400,
+       377.57
+      ]
+     ],
+     "tf": "4h",
+     "channel": null,
+     "crossed": true,
+     "flipped": false,
+     "draw_only": false,
+     "label": "",
+     "p1": {
+      "t": 1780848000,
+      "price": 377.02
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 377.02
+     },
+     "slope_per_day": 0.0,
+     "zone": [
+      376.38,
+      379.536
      ],
      "zone_lines": 4
     },
@@ -6250,10 +6037,10 @@
      },
      "slope_per_day": 1.518,
      "zone": [
-      372.502,
-      376.38
+      370.294,
+      374.074
      ],
-     "zone_lines": 5
+     "zone_lines": 4
     },
     {
      "id": 1819,
@@ -6380,8 +6167,8 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      388.543,
-      392.89316667
+      388.24,
+      391.94166667
      ],
      "zone_lines": 6
     },
@@ -6421,10 +6208,10 @@
      },
      "slope_per_day": 3.932308,
      "zone": [
-      394.075,
-      398.11833333
+      392.89316667,
+      397.24
      ],
-     "zone_lines": 8
+     "zone_lines": 6
     },
     {
      "id": 846,
@@ -6466,17 +6253,17 @@
      },
      "slope_per_day": 1.11,
      "zone": [
-      400.1,
-      403.51366667
+      397.53216667,
+      400.1
      ],
-     "zone_lines": 3
+     "zone_lines": 5
     },
     {
      "id": 4113,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 5,
+     "touches": 6,
      "fit_points": [
       [
        1793203200,
@@ -6511,10 +6298,10 @@
      },
      "slope_per_day": 0.86525,
      "zone": [
-      404.801,
+      406.14291,
       409.39670833
      ],
-     "zone_lines": 11
+     "zone_lines": 5
     },
     {
      "id": 2890,
@@ -6638,7 +6425,7 @@
    ]
   },
   "KLACUSDT": {
-   "price": 134.18,
+   "price": 133.84,
    "atr_4h": 1.69642857,
    "bar_ts": 1798747200,
    "lines": [
@@ -6926,7 +6713,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1796572800,
@@ -7141,7 +6928,7 @@
    ]
   },
   "LRCXUSDT": {
-   "price": 172.44,
+   "price": 172.18,
    "atr_4h": 2.28428571,
    "bar_ts": 1798747200,
    "lines": [
@@ -7186,9 +6973,9 @@
      "slope_per_day": -0.059394,
      "zone": [
       171.01933333,
-      172.5725
+      172.098
      ],
-     "zone_lines": 10
+     "zone_lines": 9
     },
     {
      "id": 3854,
@@ -7398,8 +7185,8 @@
      },
      "slope_per_day": -0.365,
      "zone": [
-      173.22216667,
-      175.07
+      172.5725,
+      174.43666667
      ],
      "zone_lines": 5
     },
@@ -7408,7 +7195,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 9,
      "fit_points": [
       [
        1795291200,
@@ -7439,8 +7226,8 @@
      },
      "slope_per_day": -0.335,
      "zone": [
-      175.85333333,
-      177.712
+      175.07,
+      177.03816667
      ],
      "zone_lines": 6
     },
@@ -7492,10 +7279,10 @@
      },
      "slope_per_day": -0.31,
      "zone": [
-      178.53333333,
+      177.712,
       179.9685
      ],
-     "zone_lines": 4
+     "zone_lines": 5
     },
     {
      "id": 3641,
@@ -7533,7 +7320,7 @@
      },
      "slope_per_day": -1.050566,
      "zone": [
-      183.99833333,
+      184.35896219,
       185.89563333
      ],
      "zone_lines": 4
@@ -7584,7 +7371,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1794758400,
@@ -7628,10 +7415,6 @@
      "touches": 4,
      "fit_points": [
       [
-       1793203200,
-       260.3
-      ],
-      [
        1794412800,
        241.69
       ],
@@ -7642,6 +7425,10 @@
       [
        1797523200,
        200.29
+      ],
+      [
+       1798473600,
+       187.92
       ]
      ],
      "tf": "1d",
@@ -7651,71 +7438,75 @@
      "draw_only": true,
      "label": "收敛楔形上沿",
      "p1": {
-      "t": 1793203200,
-      "price": 257.79
+      "t": 1794412800,
+      "price": 240.77363636
      },
      "p2": {
       "t": 1798747200,
-      "price": 183.99833333
+      "price": 184.35896219
      },
-     "slope_per_day": -1.15,
+     "slope_per_day": -1.124545,
      "zone": [
-      183.99833333,
-      183.99833333
+      184.35896219,
+      184.35896219
      ],
      "zone_lines": 1
     }
    ]
   },
   "MINIMAXUSDT": {
-   "price": 22.604,
+   "price": 22.592,
    "atr_4h": 1.06592857,
    "bar_ts": 1798747200,
    "lines": [
     {
-     "id": 4757,
+     "id": 3644,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
-       1798142400,
-       32.556
+       1797206400,
+       27.097
       ],
       [
-       1798185600,
-       31.1
+       1797508800,
+       27.236
       ],
       [
-       1798430400,
-       27.943
+       1797552000,
+       26.408
       ],
       [
-       1798646400,
-       23.827
+       1798603200,
+       23.311
+      ],
+      [
+       1798732800,
+       22.267
       ]
      ],
      "tf": "4h",
      "channel": null,
-     "crossed": false,
+     "crossed": true,
      "flipped": false,
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1798142400,
-      "price": 32.3235
+      "t": 1797206400,
+      "price": 27.4795
      },
      "p2": {
       "t": 1798747200,
-      "price": 22.2225
+      "price": 22.825
      },
-     "slope_per_day": -1.443,
+     "slope_per_day": -0.261,
      "zone": [
       22.2225,
-      22.8855
+      22.825
      ],
-     "zone_lines": 2
+     "zone_lines": 3
     },
     {
      "id": 1631,
@@ -7769,72 +7560,23 @@
      "label": "",
      "p1": {
       "t": 1792224000,
-      "price": 23.307
+      "price": 23.31
      },
      "p2": {
       "t": 1798747200,
-      "price": 23.307
+      "price": 23.31
      },
      "slope_per_day": 0.0,
      "zone": [
-      23.307,
-      23.44025
+      23.31,
+      24.29
      ],
-     "zone_lines": 2
-    },
-    {
-     "id": 3349,
-     "side": "resistance",
-     "kind": "horizontal",
-     "seed": false,
-     "touches": 5,
-     "fit_points": [
-      [
-       1784563200,
-       23.964
-      ],
-      [
-       1785081600,
-       23.88
-      ],
-      [
-       1785340800,
-       25.014
-      ],
-      [
-       1791475200,
-       25.092
-      ],
-      [
-       1797350400,
-       23.802
-      ]
-     ],
-     "tf": "1d",
-     "channel": null,
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1784563200,
-      "price": 24.286
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 24.286
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      24.286,
-      24.286
-     ],
-     "zone_lines": 1
+     "zone_lines": 3
     }
    ]
   },
   "MRVLUSDT": {
-   "price": 155.61,
+   "price": 155.25,
    "atr_4h": 2.17642857,
    "bar_ts": 1798747200,
    "lines": [
@@ -7886,29 +7628,82 @@
      },
      "slope_per_day": 0.198,
      "zone": [
-      154.863,
-      155.29
+      153.332,
+      155.145
      ],
      "zone_lines": 3
     },
     {
-     "id": 1634,
+     "id": 4869,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 2,
      "fit_points": [
       [
-       1797537600,
-       177.26
+       1797955200,
+       157.71
       ],
       [
-       1798056000,
-       165.62
+       1798459200,
+       153.99
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "收敛楔形下沿",
+     "p1": {
+      "t": 1797955200,
+      "price": 157.71
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 151.86428833
+     },
+     "slope_per_day": -0.637714,
+     "zone": [
+      149.53266667,
+      151.86428833
+     ],
+     "zone_lines": 4
+    },
+    {
+     "id": 2600,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 7,
+     "fit_points": [
+      [
+       1794312000,
+       158.88
       ],
       [
-       1798099200,
-       165.89
+       1794787200,
+       157.75
+      ],
+      [
+       1794945600,
+       159.14
+      ],
+      [
+       1796400000,
+       155.36
+      ],
+      [
+       1796702400,
+       152.44
+      ],
+      [
+       1797004800,
+       151.18
+      ],
+      [
+       1797148800,
+       151.47
       ]
      ],
      "tf": "4h",
@@ -7918,68 +7713,19 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1797537600,
-      "price": 176.11
+      "t": 1794312000,
+      "price": 160.07133333
      },
      "p2": {
       "t": 1798747200,
-      "price": 153.332
+      "price": 147.7
      },
-     "slope_per_day": -1.627,
+     "slope_per_day": -0.241,
      "zone": [
-      151.20691667,
-      153.332
+      147.7,
+      148.90633333
      ],
-     "zone_lines": 2
-    },
-    {
-     "id": 1904,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 5,
-     "fit_points": [
-      [
-       1796428800,
-       146.56
-      ],
-      [
-       1796472000,
-       146.83
-      ],
-      [
-       1797235200,
-       147.3
-      ],
-      [
-       1797278400,
-       146.96
-      ],
-      [
-       1797379200,
-       146.84
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1796428800,
-      "price": 146.56
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 148.67983333
-     },
-     "slope_per_day": 0.079,
-     "zone": [
-      148.67,
-      150.60333333
-     ],
-     "zone_lines": 7
+     "zone_lines": 6
     },
     {
      "id": 3154,
@@ -8107,8 +7853,49 @@
      },
      "slope_per_day": 0.68619,
      "zone": [
-      156.359115,
-      158.52
+      155.29,
+      157.27
+     ],
+     "zone_lines": 3
+    },
+    {
+     "id": 4868,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 3,
+     "fit_points": [
+      [
+       1797840000,
+       177.72
+      ],
+      [
+       1798603200,
+       161.46
+      ],
+      [
+       1798718400,
+       158.61
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "收敛楔形上沿",
+     "p1": {
+      "t": 1797840000,
+      "price": 177.72
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 158.3920725
+     },
+     "slope_per_day": -1.840755,
+     "zone": [
+      157.82166667,
+      159.72466667
      ],
      "zone_lines": 7
     },
@@ -8148,55 +7935,10 @@
      },
      "slope_per_day": 0.213,
      "zone": [
-      159.72466667,
-      161.95733333
-     ],
-     "zone_lines": 8
-    },
-    {
-     "id": 4425,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 6,
-     "fit_points": [
-      [
-       1796040000,
-       148.51
-      ],
-      [
-       1796702400,
-       152.44
-      ],
-      [
-       1797336000,
-       155.02
-      ],
-      [
-       1798286400,
-       159.53
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1796040000,
-      "price": 148.917
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 162.10833333
-     },
-     "slope_per_day": 0.421,
-     "zone": [
-      162.064,
+      160.07533333,
       162.27
      ],
-     "zone_lines": 4
+     "zone_lines": 11
     },
     {
      "id": 4811,
@@ -8240,47 +7982,6 @@
      "zone_lines": 2
     },
     {
-     "id": 3646,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 6,
-     "fit_points": [
-      [
-       1795622400,
-       118.01
-      ],
-      [
-       1796976000,
-       140.81
-      ],
-      [
-       1797379200,
-       146.84
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1795622400,
-      "price": 118.01
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 170.64403717
-     },
-     "slope_per_day": 1.455319,
-     "zone": [
-      169.25568467,
-      170.64403717
-     ],
-     "zone_lines": 2
-    },
-    {
      "id": 1907,
      "side": "resistance",
      "kind": "sloped",
@@ -8300,7 +8001,7 @@
      "channel": "parallel",
      "crossed": false,
      "flipped": false,
-     "draw_only": true,
+     "draw_only": false,
      "label": "平行通道上沿",
      "p1": {
       "t": 1791648000,
@@ -8318,52 +8019,11 @@
      "zone_lines": 1
     },
     {
-     "id": 3645,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 5,
-     "fit_points": [
-      [
-       1795089600,
-       154.78
-      ],
-      [
-       1796342400,
-       166.02
-      ],
-      [
-       1797595200,
-       177.12
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "收敛楔形上沿",
-     "p1": {
-      "t": 1795089600,
-      "price": 154.78
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 187.39127167
-     },
-     "slope_per_day": 0.770345,
-     "zone": [
-      187.39127167,
-      187.39127167
-     ],
-     "zone_lines": 1
-    },
-    {
      "id": 3647,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1794758400,
@@ -8404,7 +8064,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1795089600,
@@ -8443,55 +8103,10 @@
    ]
   },
   "MUUSDT": {
-   "price": 677.87,
+   "price": 677.17,
    "atr_4h": 10.41,
    "bar_ts": 1798747200,
    "lines": [
-    {
-     "id": 4191,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 4,
-     "fit_points": [
-      [
-       1796385600,
-       707.17
-      ],
-      [
-       1796428800,
-       706.63
-      ],
-      [
-       1796472000,
-       707.93
-      ],
-      [
-       1796947200,
-       696.05
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1796385600,
-      "price": 707.17
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 677.65
-     },
-     "slope_per_day": -1.08,
-     "zone": [
-      677.65,
-      677.65
-     ],
-     "zone_lines": 1
-    },
     {
      "id": 2603,
      "side": "support",
@@ -8573,10 +8188,10 @@
      },
      "slope_per_day": -8.873143,
      "zone": [
-      684.53285583,
+      677.65,
       685.29066667
      ],
-     "zone_lines": 2
+     "zone_lines": 4
     },
     {
      "id": 4690,
@@ -8619,9 +8234,9 @@
      "slope_per_day": -11.973962,
      "zone": [
       695.864532,
-      696.8365
+      700.1
      ],
-     "zone_lines": 4
+     "zone_lines": 5
     },
     {
      "id": 1642,
@@ -8684,9 +8299,9 @@
      "slope_per_day": 0.0,
      "zone": [
       707.84216667,
-      711.78833333
+      709.18
      ],
-     "zone_lines": 5
+     "zone_lines": 4
     },
     {
      "id": 4814,
@@ -8814,7 +8429,7 @@
    ]
   },
   "SKHYUSDT": {
-   "price": 115.35,
+   "price": 115.2,
    "atr_4h": 1.59,
    "bar_ts": 1798747200,
    "lines": [
@@ -8823,7 +8438,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 6,
+     "touches": 7,
      "fit_points": [
       [
        1797595200,
@@ -8962,7 +8577,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1797537600,
@@ -9100,7 +8715,7 @@
      "slope_per_day": -1.280597,
      "zone": [
       119.87766667,
-      120.97
+      120.74
      ],
      "zone_lines": 6
     },
@@ -9236,7 +8851,7 @@
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 4,
+     "touches": 5,
      "fit_points": [
       [
        1798027200,
@@ -9271,32 +8886,32 @@
    ]
   },
   "SNDKUSDT": {
-   "price": 83.75,
+   "price": 83.66,
    "atr_4h": 1.54642857,
    "bar_ts": 1798747200,
    "lines": [
     {
-     "id": 2837,
+     "id": 3665,
      "side": "support",
-     "kind": "sloped",
+     "kind": "horizontal",
      "seed": false,
      "touches": 6,
      "fit_points": [
       [
-       1794052800,
-       103.1825
+       1795435200,
+       82.69
       ],
       [
-       1794326400,
-       103.55625
+       1796947200,
+       82.74
       ],
       [
-       1794859200,
-       99.5725
+       1796990400,
+       82.68
       ],
       [
-       1796356800,
-       94.18
+       1797940800,
+       83.81
       ]
      ],
      "tf": "4h",
@@ -9306,19 +8921,19 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1794052800,
-      "price": 103.18
+      "t": 1795435200,
+      "price": 82.98
      },
      "p2": {
       "t": 1798747200,
-      "price": 82.153
+      "price": 82.98
      },
-     "slope_per_day": -0.387,
+     "slope_per_day": 0.0,
      "zone": [
       82.153,
       83.704
      ],
-     "zone_lines": 11
+     "zone_lines": 12
     },
     {
      "id": 4707,
@@ -9445,7 +9060,7 @@
       84.16,
       85.68
      ],
-     "zone_lines": 5
+     "zone_lines": 6
     },
     {
      "id": 2611,
@@ -9618,7 +9233,7 @@
    ]
   },
   "STXSTOCKUSDT": {
-   "price": 600.44,
+   "price": 599.26,
    "atr_4h": 7.18857143,
    "bar_ts": 1798747200,
    "lines": [
@@ -9654,8 +9269,8 @@
      },
      "slope_per_day": 5.038571,
      "zone": [
-      594.94466667,
-      600.96233333
+      591.31,
+      597.39403983
      ],
      "zone_lines": 6
     },
@@ -9695,10 +9310,10 @@
      },
      "slope_per_day": -3.39,
      "zone": [
-      586.64,
-      592.84
+      585.594,
+      589.11666667
      ],
-     "zone_lines": 6
+     "zone_lines": 5
     },
     {
      "id": 4717,
@@ -9732,8 +9347,8 @@
      },
      "slope_per_day": 0.953333,
      "zone": [
-      579.87777467,
-      585.594
+      577.059,
+      580.68333333
      ],
      "zone_lines": 3
     },
@@ -9816,27 +9431,27 @@
      "zone_lines": 1
     },
     {
-     "id": 3916,
+     "id": 4474,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 8,
+     "touches": 6,
      "fit_points": [
       [
-       1793966400,
-       512.2
+       1797595200,
+       594.79
       ],
       [
-       1794787200,
-       529.49
+       1797854400,
+       595.81
       ],
       [
-       1794945600,
-       534.02
+       1798171200,
+       595.82
       ],
       [
-       1796385600,
-       564.59
+       1798257600,
+       598.03
       ]
      ],
      "tf": "4h",
@@ -9846,14 +9461,67 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1793966400,
-      "price": 513.23466667
+      "t": 1797595200,
+      "price": 594.79
      },
      "p2": {
       "t": 1798747200,
-      "price": 614.716
+      "price": 599.32333333
      },
-     "slope_per_day": 1.834,
+     "slope_per_day": 0.34,
+     "zone": [
+      599.32333333,
+      600.96233333
+     ],
+     "zone_lines": 2
+    },
+    {
+     "id": 4832,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 8,
+     "fit_points": [
+      [
+       1796155200,
+       594.73
+      ],
+      [
+       1796270400,
+       595.22
+      ],
+      [
+       1796313600,
+       599.79
+      ],
+      [
+       1798056000,
+       610.82
+      ],
+      [
+       1798113600,
+       609.57
+      ],
+      [
+       1798531200,
+       612.3
+      ]
+     ],
+     "tf": "4h",
+     "channel": null,
+     "crossed": true,
+     "flipped": false,
+     "draw_only": false,
+     "label": "",
+     "p1": {
+      "t": 1796155200,
+      "price": 595.37666667
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 613.07666667
+     },
+     "slope_per_day": 0.59,
      "zone": [
       608.19,
       614.716
@@ -9902,51 +9570,6 @@
      "zone": [
       615.91,
       622.677
-     ],
-     "zone_lines": 5
-    },
-    {
-     "id": 2411,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 6,
-     "fit_points": [
-      [
-       1795622400,
-       433.04
-      ],
-      [
-       1796644800,
-       496.64
-      ],
-      [
-       1796788800,
-       497.97
-      ],
-      [
-       1796860800,
-       516.53
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1795622400,
-      "price": 433.04
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 627.43583333
-     },
-     "slope_per_day": 5.375,
-     "zone": [
-      623.44566667,
-      627.43583333
      ],
      "zone_lines": 5
     },
@@ -10113,28 +9736,32 @@
    ]
   },
   "TSLAUSDT": {
-   "price": 390.89,
+   "price": 390.65,
    "atr_4h": 3.60142857,
    "bar_ts": 1798747200,
    "lines": [
     {
-     "id": 3252,
+     "id": 2282,
      "side": "support",
-     "kind": "sloped",
+     "kind": "horizontal",
      "seed": false,
-     "touches": 5,
+     "touches": 7,
      "fit_points": [
       [
-       1797969600,
-       394.49
+       1794643200,
+       389.64
       ],
       [
-       1798286400,
-       393.16
+       1794830400,
+       390.19
       ],
       [
-       1798459200,
-       391.55
+       1795003200,
+       389.66
+      ],
+      [
+       1795521600,
+       390.51
       ]
      ],
      "tf": "4h",
@@ -10144,17 +9771,17 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1797969600,
-      "price": 394.45433333
+      "t": 1794643200,
+      "price": 389.44
      },
      "p2": {
       "t": 1798747200,
-      "price": 390.87233333
+      "price": 389.44
      },
-     "slope_per_day": -0.398,
+     "slope_per_day": 0.0,
      "zone": [
-      387.467,
-      390.87233333
+      386.95066667,
+      390.33916667
      ],
      "zone_lines": 6
     },
@@ -10198,99 +9825,10 @@
      },
      "slope_per_day": -2.135,
      "zone": [
-      384.41833333,
-      386.95066667
+      382.72,
+      386.0
      ],
      "zone_lines": 7
-    },
-    {
-     "id": 1451,
-     "side": "support",
-     "kind": "horizontal",
-     "seed": false,
-     "touches": 16,
-     "fit_points": [
-      [
-       1777377600,
-       382.9
-      ],
-      [
-       1782561600,
-       381.15
-      ],
-      [
-       1782633600,
-       381.23
-      ],
-      [
-       1784448000,
-       383.5
-      ],
-      [
-       1784635200,
-       384.18
-      ],
-      [
-       1788451200,
-       384.11
-      ],
-      [
-       1790222400,
-       382.1
-      ],
-      [
-       1790265600,
-       383.38
-      ],
-      [
-       1791216000,
-       381.68
-      ],
-      [
-       1791273600,
-       383.88
-      ],
-      [
-       1791374400,
-       382.63
-      ],
-      [
-       1791648000,
-       383.38
-      ],
-      [
-       1792137600,
-       382.84
-      ],
-      [
-       1792742400,
-       381.19
-      ],
-      [
-       1794254400,
-       382.6
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1777377600,
-      "price": 382.72
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 382.72
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      379.23933333,
-      382.72
-     ],
-     "zone_lines": 3
     },
     {
      "id": 4720,
@@ -10325,9 +9863,9 @@
      "slope_per_day": -1.096,
      "zone": [
       376.73666667,
-      379.39466667
+      379.60666667
      ],
-     "zone_lines": 4
+     "zone_lines": 6
     },
     {
      "id": 1460,
@@ -10377,6 +9915,43 @@
       375.03
      ],
      "zone_lines": 5
+    },
+    {
+     "id": 3380,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 3,
+     "fit_points": [
+      [
+       1793894400,
+       335.99
+      ],
+      [
+       1795190400,
+       345.0
+      ]
+     ],
+     "tf": "1d",
+     "channel": "parallel",
+     "crossed": true,
+     "flipped": false,
+     "draw_only": false,
+     "label": "平行通道下沿",
+     "p1": {
+      "t": 1793894400,
+      "price": 335.99
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 369.72746317
+     },
+     "slope_per_day": 0.600667,
+     "zone": [
+      369.72746317,
+      371.31
+     ],
+     "zone_lines": 2
     },
     {
      "id": 1663,
@@ -10454,10 +10029,55 @@
      },
      "slope_per_day": 0.0,
      "zone": [
-      391.51,
-      394.65633333
+      390.87233333,
+      393.29533333
      ],
-     "zone_lines": 5
+     "zone_lines": 6
+    },
+    {
+     "id": 2283,
+     "side": "resistance",
+     "kind": "horizontal",
+     "seed": false,
+     "touches": 6,
+     "fit_points": [
+      [
+       1777896000,
+       395.03
+      ],
+      [
+       1794772800,
+       394.68
+      ],
+      [
+       1795089600,
+       394.77
+      ],
+      [
+       1795435200,
+       394.0
+      ]
+     ],
+     "tf": "4h",
+     "channel": null,
+     "crossed": true,
+     "flipped": false,
+     "draw_only": false,
+     "label": "",
+     "p1": {
+      "t": 1777896000,
+      "price": 394.62
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 394.62
+     },
+     "slope_per_day": 0.0,
+     "zone": [
+      394.62,
+      397.814
+     ],
+     "zone_lines": 6
     },
     {
      "id": 2041,
@@ -10491,110 +10111,49 @@
      },
      "slope_per_day": -0.663125,
      "zone": [
-      395.3485,
-      399.07510417
+      398.602,
+      400.722
      ],
-     "zone_lines": 7
+     "zone_lines": 5
     },
     {
-     "id": 1666,
+     "id": 4885,
      "side": "resistance",
      "kind": "horizontal",
      "seed": false,
-     "touches": 14,
+     "touches": 8,
      "fit_points": [
       [
-       1777982400,
-       402.3
+       1780963200,
+       418.73
       ],
       [
-       1778083200,
-       402.02
+       1781481600,
+       415.0
       ],
       [
-       1781222400,
-       403.8
+       1782086400,
+       414.45
       ],
       [
-       1781712000,
-       405.33
+       1783353600,
+       420.0
       ],
       [
-       1781798400,
-       402.12
+       1783699200,
+       413.33
       ],
       [
-       1782043200,
-       403.34
+       1793116800,
+       413.24
       ],
       [
-       1783281600,
-       401.55
+       1793548800,
+       414.66
       ],
       [
-       1784030400,
-       402.54
-      ],
-      [
-       1793361600,
-       404.9
-      ],
-      [
-       1793520000,
-       401.58
-      ],
-      [
-       1794528000,
-       402.0
-      ],
-      [
-       1794571200,
-       404.73
-      ],
-      [
-       1795795200,
-       402.43
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1777982400,
-      "price": 402.72
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 402.72
-     },
-     "slope_per_day": 0.0,
-     "zone": [
-      400.316,
-      402.72
-     ],
-     "zone_lines": 4
-    },
-    {
-     "id": 2696,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 4,
-     "fit_points": [
-      [
-       1794758400,
-       394.68
-      ],
-      [
-       1795017600,
-       394.77
-      ],
-      [
-       1795363200,
-       394.0
+       1796572800,
+       417.78
       ]
      ],
      "tf": "1d",
@@ -10604,19 +10163,19 @@
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1794758400,
-      "price": 394.678
+      "t": 1780963200,
+      "price": 415.9
      },
      "p2": {
       "t": 1798747200,
-      "price": 412.31366667
+      "price": 415.9
      },
-     "slope_per_day": 0.382,
+     "slope_per_day": 0.0,
      "zone": [
       412.31366667,
-      412.31366667
+      415.9
      ],
-     "zone_lines": 1
+     "zone_lines": 2
     },
     {
      "id": 3597,
@@ -10709,6 +10268,47 @@
      "zone_lines": 1
     },
     {
+     "id": 3379,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 3,
+     "fit_points": [
+      [
+       1788451200,
+       384.11
+      ],
+      [
+       1793548800,
+       414.66
+      ],
+      [
+       1796313600,
+       431.04
+      ]
+     ],
+     "tf": "1d",
+     "channel": "parallel",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": true,
+     "label": "平行通道上沿",
+     "p1": {
+      "t": 1788451200,
+      "price": 384.11
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 445.8141425
+     },
+     "slope_per_day": 0.517797,
+     "zone": [
+      445.8141425,
+      445.8141425
+     ],
+     "zone_lines": 1
+    },
+    {
      "id": 3596,
      "side": "resistance",
      "kind": "sloped",
@@ -10752,62 +10352,66 @@
    ]
   },
   "TSMUSDT": {
-   "price": 339.33,
+   "price": 338.92,
    "atr_4h": 3.74071429,
    "bar_ts": 1798747200,
    "lines": [
     {
-     "id": 4328,
+     "id": 3447,
      "side": "support",
      "kind": "sloped",
      "seed": false,
-     "touches": 6,
+     "touches": 7,
      "fit_points": [
       [
-       1793606400,
-       416.86
+       1795003200,
+       357.42
       ],
       [
-       1793736000,
-       413.53
+       1795046400,
+       357.37
       ],
       [
-       1793779200,
-       413.17
+       1795939200,
+       351.75
       ],
       [
-       1794787200,
-       398.59
+       1796472000,
+       349.41
       ],
       [
-       1796212800,
-       376.64
+       1797566400,
+       344.44
       ],
       [
-       1797969600,
-       350.33
+       1797940800,
+       340.95
+      ],
+      [
+       1798732800,
+       337.29
       ]
      ],
      "tf": "4h",
      "channel": null,
      "crossed": true,
-     "flipped": true,
+     "flipped": false,
      "draw_only": false,
      "label": "",
      "p1": {
-      "t": 1793606400,
-      "price": 415.67566667
+      "t": 1795003200,
+      "price": 355.854
      },
      "p2": {
       "t": 1798747200,
-      "price": 338.68266667
+      "price": 338.044
      },
-     "slope_per_day": -1.294,
+     "slope_per_day": -0.411,
      "zone": [
-      336.62166667,
-      339.04166667
+      334.8385,
+      338.68266667
      ],
-     "zone_lines": 4
+     "zone_lines": 6
     },
     {
      "id": 2628,
@@ -10850,9 +10454,9 @@
      "slope_per_day": -1.720167,
      "zone": [
       332.25166667,
-      335.15916667
+      334.35833333
      ],
-     "zone_lines": 6
+     "zone_lines": 4
     },
     {
      "id": 4030,
@@ -10915,8 +10519,8 @@
        321.74
       ],
       [
-       1797350400,
-       314.86
+       1796918400,
+       318.96
       ]
      ],
      "tf": "1d",
@@ -10927,18 +10531,18 @@
      "label": "收敛楔形下沿",
      "p1": {
       "t": 1795190400,
-      "price": 323.46
+      "price": 318.79
      },
      "p2": {
       "t": 1798747200,
-      "price": 309.29866667
+      "price": 319.13991667
      },
-     "slope_per_day": -0.344,
+     "slope_per_day": 0.0085,
      "zone": [
-      309.29866667,
-      312.387481
+      319.13991667,
+      319.13991667
      ],
-     "zone_lines": 2
+     "zone_lines": 1
     },
     {
      "id": 2697,
@@ -10982,125 +10586,68 @@
      "zone_lines": 1
     },
     {
-     "id": 2625,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 10,
-     "fit_points": [
-      [
-       1793736000,
-       413.53
-      ],
-      [
-       1793779200,
-       413.17
-      ],
-      [
-       1794787200,
-       398.59
-      ],
-      [
-       1796140800,
-       379.81
-      ],
-      [
-       1796212800,
-       376.64
-      ],
-      [
-       1797537600,
-       358.23
-      ],
-      [
-       1797638400,
-       358.26
-      ]
-     ],
-     "tf": "4h",
-     "channel": null,
-     "crossed": true,
-     "flipped": false,
-     "draw_only": false,
-     "label": "",
-     "p1": {
-      "t": 1793736000,
-      "price": 412.4775
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 342.0075
-     },
-     "slope_per_day": -1.215,
-     "zone": [
-      340.02,
-      342.0075
-     ],
-     "zone_lines": 9
-    },
-    {
-     "id": 2059,
+     "id": 4888,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
      "touches": 4,
      "fit_points": [
       [
-       1791734400,
-       461.84
+       1798214400,
+       346.02
       ],
       [
-       1794412800,
-       417.42
+       1798444800,
+       342.38
       ],
       [
-       1796313600,
-       382.62
+       1798560000,
+       342.89
       ],
       [
-       1797782400,
-       363.58
+       1798646400,
+       340.61
       ]
      ],
-     "tf": "1d",
+     "tf": "4h",
      "channel": "wedge",
-     "crossed": true,
+     "crossed": false,
      "flipped": false,
      "draw_only": false,
-     "label": "收敛楔形上沿",
+     "label": "收敛楔形下沿",
      "p1": {
-      "t": 1791734400,
-      "price": 461.84
+      "t": 1798214400,
+      "price": 346.02
      },
      "p2": {
       "t": 1798747200,
-      "price": 345.53603983
+      "price": 339.34766667
      },
-     "slope_per_day": -1.432903,
+     "slope_per_day": -1.082,
      "zone": [
-      344.2675,
-      347.971443
+      339.04166667,
+      342.0075
      ],
-     "zone_lines": 4
+     "zone_lines": 11
     },
     {
-     "id": 4838,
+     "id": 3796,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 5,
      "fit_points": [
       [
-       1794571200,
-       412.6
+       1794384000,
+       418.96
       ],
       [
        1797840000,
        363.56
       ],
       [
-       1798632000,
-       351.56
+       1798516800,
+       351.72
       ]
      ],
      "tf": "4h",
@@ -11110,19 +10657,64 @@
      "draw_only": false,
      "label": "收敛楔形上沿",
      "p1": {
-      "t": 1794571200,
-      "price": 412.6
+      "t": 1794384000,
+      "price": 418.96
      },
      "p2": {
       "t": 1798747200,
-      "price": 349.82838833
+      "price": 347.971443
      },
-     "slope_per_day": -1.298723,
+     "slope_per_day": -1.405714,
+     "zone": [
+      344.2675,
+      348.745
+     ],
+     "zone_lines": 4
+    },
+    {
+     "id": 4887,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 4,
+     "fit_points": [
+      [
+       1797854400,
+       363.58
+      ],
+      [
+       1798516800,
+       351.72
+      ],
+      [
+       1798603200,
+       350.72
+      ],
+      [
+       1798689600,
+       347.88
+      ]
+     ],
+     "tf": "4h",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": false,
+     "label": "收敛楔形上沿",
+     "p1": {
+      "t": 1797854400,
+      "price": 363.58
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 348.24692467
+     },
+     "slope_per_day": -1.483846,
      "zone": [
       348.01383333,
       351.28666667
      ],
-     "zone_lines": 3
+     "zone_lines": 4
     },
     {
      "id": 2698,
@@ -11211,6 +10803,51 @@
      "zone_lines": 1
     },
     {
+     "id": 2059,
+     "side": "resistance",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 4,
+     "fit_points": [
+      [
+       1794412800,
+       417.42
+      ],
+      [
+       1796313600,
+       382.62
+      ],
+      [
+       1797782400,
+       363.58
+      ],
+      [
+       1798560000,
+       351.56
+      ]
+     ],
+     "tf": "1d",
+     "channel": "wedge",
+     "crossed": false,
+     "flipped": false,
+     "draw_only": true,
+     "label": "收敛楔形上沿",
+     "p1": {
+      "t": 1794412800,
+      "price": 415.66666667
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 348.666274
+     },
+     "slope_per_day": -1.335556,
+     "zone": [
+      348.666274,
+      348.666274
+     ],
+     "zone_lines": 1
+    },
+    {
      "id": 2629,
      "side": "support",
      "kind": "sloped",
@@ -11246,88 +10883,14 @@
       257.99000817
      ],
      "zone_lines": 1
-    },
-    {
-     "id": 4839,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1795204800,
-       318.79
-      ],
-      [
-       1797379200,
-       314.86
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1795204800,
-      "price": 318.79
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 312.387481
-     },
-     "slope_per_day": -0.156159,
-     "zone": [
-      312.387481,
-      312.387481
-     ],
-     "zone_lines": 1
     }
    ]
   },
   "WDCUSDT": {
-   "price": 346.34,
+   "price": 345.49,
    "atr_4h": 4.92357143,
    "bar_ts": 1798747200,
    "lines": [
-    {
-     "id": 4778,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 3,
-     "fit_points": [
-      [
-       1797998400,
-       346.37
-      ],
-      [
-       1798459200,
-       346.01
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": false,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1797998400,
-      "price": 346.37
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 345.785
-     },
-     "slope_per_day": -0.0675,
-     "zone": [
-      340.92,
-      345.785
-     ],
-     "zone_lines": 4
-    },
     {
      "id": 3281,
      "side": "support",
@@ -11376,10 +10939,51 @@
      },
      "slope_per_day": 1.828,
      "zone": [
-      336.124,
-      339.93933333
+      337.34666667,
+      342.47333333
      ],
-     "zone_lines": 5
+     "zone_lines": 6
+    },
+    {
+     "id": 4031,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 4,
+     "fit_points": [
+      [
+       1797537600,
+       383.8
+      ],
+      [
+       1797595200,
+       380.5
+      ],
+      [
+       1797840000,
+       372.42
+      ]
+     ],
+     "tf": "4h",
+     "channel": null,
+     "crossed": true,
+     "flipped": true,
+     "draw_only": false,
+     "label": "",
+     "p1": {
+      "t": 1797537600,
+      "price": 383.5
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 336.124
+     },
+     "slope_per_day": -3.384,
+     "zone": [
+      336.124,
+      336.124
+     ],
+     "zone_lines": 1
     },
     {
      "id": 2070,
@@ -11419,45 +11023,86 @@
      "zone_lines": 1
     },
     {
-     "id": 4725,
+     "id": 4892,
+     "side": "support",
+     "kind": "sloped",
+     "seed": false,
+     "touches": 4,
+     "fit_points": [
+      [
+       1788364800,
+       421.56
+      ],
+      [
+       1789488000,
+       407.87
+      ],
+      [
+       1790870400,
+       397.83
+      ],
+      [
+       1791475200,
+       386.88
+      ]
+     ],
+     "tf": "1d",
+     "channel": null,
+     "crossed": true,
+     "flipped": false,
+     "draw_only": false,
+     "label": "楔形已过顶点",
+     "p1": {
+      "t": 1788364800,
+      "price": 421.56
+     },
+     "p2": {
+      "t": 1798747200,
+      "price": 305.7994845
+     },
+     "slope_per_day": -0.963333,
+     "zone": [
+      305.7994845,
+      305.7994845
+     ],
+     "zone_lines": 1
+    },
+    {
+     "id": 4778,
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
      "touches": 3,
      "fit_points": [
       [
-       1797595200,
-       380.5
+       1797998400,
+       346.37
       ],
       [
-       1797840000,
-       372.42
-      ],
-      [
-       1798286400,
-       359.95
+       1798459200,
+       346.01
       ]
      ],
      "tf": "4h",
      "channel": "wedge",
-     "crossed": true,
-     "flipped": true,
+     "crossed": false,
+     "flipped": false,
      "draw_only": false,
-     "label": "收敛楔形上沿",
+     "label": "收敛楔形下沿",
      "p1": {
-      "t": 1797595200,
-      "price": 379.2583871
+      "t": 1797998400,
+      "price": 346.37
      },
      "p2": {
       "t": 1798747200,
-      "price": 347.0777471
+      "price": 345.785
      },
-     "slope_per_day": -2.413548,
+     "slope_per_day": -0.0675,
      "zone": [
-      346.79166667,
+      345.66928333,
       347.0777471
      ],
-     "zone_lines": 2
+     "zone_lines": 4
     },
     {
      "id": 3284,
@@ -11496,9 +11141,9 @@
      "slope_per_day": 1.134,
      "zone": [
       351.944,
-      356.25583333
+      356.54733333
      ],
-     "zone_lines": 9
+     "zone_lines": 11
     },
     {
      "id": 4777,
@@ -11541,7 +11186,7 @@
      "slope_per_day": -1.23125,
      "zone": [
       358.32,
-      362.69
+      362.65666667
      ],
      "zone_lines": 6
     },
@@ -11550,7 +11195,7 @@
      "side": "resistance",
      "kind": "sloped",
      "seed": false,
-     "touches": 3,
+     "touches": 4,
      "fit_points": [
       [
        1794499200,
@@ -11583,121 +11228,6 @@
      "zone": [
       371.557325,
       371.557325
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 4842,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1796918400,
-       287.31
-      ],
-      [
-       1797955200,
-       345.08
-      ]
-     ],
-     "tf": "1d",
-     "channel": "wedge",
-     "crossed": true,
-     "flipped": true,
-     "draw_only": false,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1796918400,
-      "price": 287.31
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 389.20986817
-     },
-     "slope_per_day": 4.814167,
-     "zone": [
-      389.20986817,
-      389.20986817
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 4726,
-     "side": "support",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 2,
-     "fit_points": [
-      [
-       1798027200,
-       345.08
-      ],
-      [
-       1798430400,
-       345.41
-      ]
-     ],
-     "tf": "4h",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "收敛楔形下沿",
-     "p1": {
-      "t": 1798027200,
-      "price": 345.08
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 345.66928333
-     },
-     "slope_per_day": 0.070714,
-     "zone": [
-      345.66928333,
-      345.66928333
-     ],
-     "zone_lines": 1
-    },
-    {
-     "id": 4841,
-     "side": "resistance",
-     "kind": "sloped",
-     "seed": false,
-     "touches": 3,
-     "fit_points": [
-      [
-       1795017600,
-       316.54
-      ],
-      [
-       1796140800,
-       345.15
-      ],
-      [
-       1797523200,
-       383.8
-      ]
-     ],
-     "tf": "1d",
-     "channel": "wedge",
-     "crossed": false,
-     "flipped": false,
-     "draw_only": true,
-     "label": "收敛楔形上沿",
-     "p1": {
-      "t": 1795017600,
-      "price": 316.54
-     },
-     "p2": {
-      "t": 1798747200,
-      "price": 416.65688167
-     },
-     "slope_per_day": 2.31931,
-     "zone": [
-      416.65688167,
-      416.65688167
      ],
      "zone_lines": 1
     }
